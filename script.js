@@ -1,0 +1,123 @@
+
+// Expandable Game Poster Collections 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const posterStages = document.querySelectorAll(
+        ".expandable-poster-stage"
+    );
+
+    posterStages.forEach(function (stage) {
+
+        const posterWindow = stage.querySelector(".poster-window");
+        const posterGrid = stage.querySelector(".poster-grid");
+        const toggleButton = stage.querySelector(".poster-toggle");
+
+        if (!posterWindow || !posterGrid || !toggleButton) {
+            return;
+        }
+
+        let previewHeight = 0;
+
+        // Calculate the height needed to show one full row
+        // and part of the following row.
+        function calculatePreviewHeight() {
+
+            const posterCards = Array.from(posterGrid.children);
+
+            if (posterCards.length === 0) {
+                return;
+            }
+
+            const firstRowTop = posterCards[0].offsetTop;
+
+            const firstRowCards = posterCards.filter(function (card) {
+                return card.offsetTop === firstRowTop;
+            });
+
+            const secondRowCards = posterCards.filter(function (card) {
+                return card.offsetTop > firstRowTop;
+            });
+
+            const firstRowBottom = Math.max(
+                ...firstRowCards.map(function (card) {
+                    return card.offsetTop + card.offsetHeight;
+                })
+            );
+
+            if (secondRowCards.length > 0) {
+
+                const secondRowTop = Math.min(
+                    ...secondRowCards.map(function (card) {
+                        return card.offsetTop;
+                    })
+                );
+
+                const secondRowHeight = Math.max(
+                    ...secondRowCards
+                        .filter(function (card) {
+                            return card.offsetTop === secondRowTop;
+                        })
+                        .map(function (card) {
+                            return card.offsetHeight;
+                        })
+                );
+
+                previewHeight =
+                    firstRowBottom + (secondRowHeight * 0.45);
+
+            } else {
+                previewHeight = firstRowBottom;
+            }
+
+            if (stage.classList.contains("is-expanded")) {
+                posterWindow.style.maxHeight =
+                    posterGrid.scrollHeight + "px";
+            } else {
+                posterWindow.style.maxHeight =
+                    previewHeight + "px";
+            }
+        }
+
+        // Show more or show less when the button is clicked.
+        toggleButton.addEventListener("click", function () {
+
+            const isExpanded = stage.classList.contains("is-expanded");
+
+            if (!isExpanded) {
+
+                stage.classList.add("is-expanded");
+
+                posterWindow.style.maxHeight =
+                    posterGrid.scrollHeight + "px";
+
+                toggleButton.textContent = "Show less";
+                toggleButton.setAttribute("aria-expanded", "true");
+
+            } else {
+
+                posterWindow.style.maxHeight =
+                    posterGrid.scrollHeight + "px";
+
+                // Allow the browser to register the current height.
+                posterWindow.offsetHeight;
+
+                stage.classList.remove("is-expanded");
+
+                posterWindow.style.maxHeight =
+                    previewHeight + "px";
+
+                toggleButton.textContent = "Show me more!";
+                toggleButton.setAttribute("aria-expanded", "false");
+            }
+        });
+
+        // Set the initial preview height.
+        calculatePreviewHeight();
+
+        // Recalculate when the browser window changes size.
+        window.addEventListener("resize", calculatePreviewHeight);
+
+    });
+
+});
