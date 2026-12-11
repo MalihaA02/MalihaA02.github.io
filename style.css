@@ -14,7 +14,7 @@ body {
 ================================= */
 
 #home {
-    background-color: #f8afaf;
+    background-color: #F1E8E0;
     padding: 120px 30px;
     text-align: center;
 }
@@ -100,4 +100,83 @@ body {
 .btn:focus-visible {
     outline: 3px solid #35242C;
     outline-offset: 4px;
+}
+
+
+/* =================================
+   WEBSITE LOGO
+================================= */
+
+.logo-container {
+    background-color: #F1E8E0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 20px;
+}
+
+.site-logo {
+    width: 220px;
+    max-width: 80%;
+    height: auto;
+    display: block;
+
+    
+
+
+/* =================================
+   ABOUT ME SECTION
+================================= */
+
+#about {
+    background-color: #F1E8E0;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+.about-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Small decorative heading */
+.section-tagline {
+    color: #A75F3C;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+/* About Me heading */
+#about h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* Introduction paragraph */
+.about-intro {
+    color: #CD3161;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* Regular paragraphs */
+#about p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Highlighted closing message */
+.about-highlight {
+    background-color: #F8D7AF;
+    border-left: 5px solid #CD3161;
+    border-radius: 8px;
+    padding: 20px;
+    font-weight: bold;
+    margin-top: 35px;
 }
