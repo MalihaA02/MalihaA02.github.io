@@ -32,22 +32,29 @@
     </div>
 
 
-    <!-- Navigation Bar -->
-    <header>
-        <nav>
-            <a href="#home">MalBread</a>
 
-            <ul>
+    <!-- THe Nav Bar -->
+    <header>
+        <nav class="main-nav">
+            <a href="#home" class="nav-logo">
+                <img src="images/malbread-logo.png"
+                    alt="MalBread home"
+                    class="nav-logo-img">
+            </a>
+
+            <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About Me</a></li>
-                <li><a href="#content">Content & Social Media</a></li>
-                <li><a href="#statistics">Twitch Statistics</a></li>
+                <li><a href="#content">Content</a></li>
+                <li><a href="#statistics">Statistics</a></li>
                 <li><a href="#partnerships">Partnerships</a></li>
                 <li><a href="#faq">FAQ</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
             </ul>
+
         </nav>
     </header>
+
 
     <!-- Home Section -->
     
@@ -136,6 +143,8 @@
 
 
     <!-- Content & Social Media Section -->
+
+    <!-- Content & Social Media Section -->
     <section id="content">
 
         <div class="container">
@@ -150,6 +159,7 @@
                 plenty of ways to follow along!
             </p>
 
+
             <!-- YouTube Channel Trailer -->
             <div class="trailer-container">
 
@@ -161,136 +171,264 @@
                 </p>
 
                 <div class="video-wrapper">
-
                     <iframe
-                        src="https://www.youtube-nocookie.com/embed/upG17WeVC8o"
+                        src="https://www.youtube.com/embed/upG17WeVC8o"
                         title="MalBread YouTube Channel Trailer"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                         referrerpolicy="strict-origin-when-cross-origin"
                         allowfullscreen>
                     </iframe>
-
                 </div>
 
             </div>
 
-            <!-- Live Streaming & Community -->
+
+            <!-- =================================
+                LIVE STREAMING & COMMUNITY
+            ================================== -->
+
             <h3 class="platform-category">Live Streaming & Community</h3>
 
             <div class="row g-4">
 
+                <!-- Twitch -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="https://www.twitch.tv/malbread"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="social-card">
-                        <h4>Twitch</h4>
-                        <p>Join my livestreams, gaming sessions and special events.</p>
-                        <span>Visit my channel →</span>
+
+                        <img src="images/logos/twitch.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Twitch</h4>
+                            <p>Join my livestreams, gaming sessions and special events.</p>
+                            <span>Visit my channel →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- Discord -->
                 <div class="col-12 col-sm-6 col-lg-4">
-                    <a href="https://discord.gg/NxrDTvcrms"
+                    <a href="#"
                     class="social-card">
-                        <h4>Discord</h4>
-                        <p>Connect with the community, join movie nights and get stream notifications.</p>
-                        <span>Join the community →</span>
+
+                        <img src="images/logos/discord.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Discord</h4>
+                            <p>Connect with the community, join movie nights and get stream notifications.</p>
+                            <span>Join the community →</span>
+                        </div>
+
                     </a>
                 </div>
 
             </div>
 
-            <!-- Gaming Content -->
+
+            <!-- =================================
+                GAMING CONTENT
+            ================================== -->
+
             <h3 class="platform-category">Gaming Content</h3>
 
             <div class="row g-4">
 
+                <!-- MalBreadTV -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>MalBreadTV</h4>
-                        <p>Watch gaming videos, first playthroughs and edited adventures.</p>
-                        <span>Watch my videos →</span>
+
+                        <img src="images/logos/youtube.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>MalBreadTV</h4>
+                            <p>Watch gaming videos, first playthroughs and edited adventures.</p>
+                            <span>Watch my videos →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- Backloggd -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>Backloggd</h4>
-                        <p>Explore my gaming experiences, ratings and reviews.</p>
-                        <span>Explore my games →</span>
+
+                        <img src="images/logos/backloggd.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Backloggd</h4>
+                            <p>Explore my gaming experiences, ratings and reviews.</p>
+                            <span>Explore my games →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- TikTok -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>TikTok</h4>
-                        <p>Catch short clips, funny moments and stream highlights.</p>
-                        <span>Watch my clips →</span>
+
+                        <img src="images/logos/tiktok.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>TikTok</h4>
+                            <p>Catch short clips, funny moments and stream highlights.</p>
+                            <span>Watch my clips →</span>
+                        </div>
+
                     </a>
                 </div>
 
             </div>
 
-            <!-- Other Content & Social Media -->
+
+            <!-- =================================
+                OTHER CONTENT & SOCIAL MEDIA
+            ================================== -->
+
             <h3 class="platform-category">Other Content & Social Media</h3>
 
             <div class="row g-4">
 
+                <!-- YouTube - MalBread -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>YouTube - MalBread</h4>
-                        <p>Discover movie reactions and other video content.</p>
-                        <span>Watch my reactions →</span>
+
+                        <img src="images/logos/youtube.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>YouTube - MalBread</h4>
+                            <p>Discover movie reactions and other video content.</p>
+                            <span>Watch my reactions →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- Instagram -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>Instagram</h4>
-                        <p>Follow updates, announcements and behind-the-scenes moments.</p>
-                        <span>Follow me →</span>
+
+                        <img src="images/logos/instagram.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Instagram</h4>
+                            <p>Follow updates, announcements and behind-the-scenes moments.</p>
+                            <span>Follow me →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- X / Twitter -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>X / Twitter</h4>
-                        <p>Keep up with my latest updates and announcements.</p>
-                        <span>Follow me →</span>
+
+                        <img src="images/logos/x.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>X / Twitter</h4>
+                            <p>Keep up with my latest updates and announcements.</p>
+                            <span>Follow me →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- Threads -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>Threads</h4>
-                        <p>Join casual conversations and everyday posts.</p>
-                        <span>Find me on Threads →</span>
+
+                        <img src="images/logos/threads.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Threads</h4>
+                            <p>Join casual conversations and everyday posts.</p>
+                            <span>Find me on Threads →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- Letterboxd -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>Letterboxd</h4>
-                        <p>Explore my movie reviews, ratings and reactions.</p>
-                        <span>See my movie diary →</span>
+
+                        <img src="images/logos/letterboxd.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Letterboxd</h4>
+                            <p>Explore my movie reviews, ratings and reactions.</p>
+                            <span>See my movie diary →</span>
+                        </div>
+
                     </a>
                 </div>
 
+
+                <!-- Patreon -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="#"
                     class="social-card">
-                        <h4>Patreon</h4>
-                        <p>Support my content and help the MalBread community grow.</p>
-                        <span>Support my work →</span>
+
+                        <img src="images/logos/patreon.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Patreon</h4>
+                            <p>Support my content and help the MalBread community grow.</p>
+                            <span>Support my work →</span>
+                        </div>
+
                     </a>
                 </div>
 
@@ -299,6 +437,7 @@
         </div>
 
     </section>
+
 
 
     <!-- Twitch Statistics Section -->
