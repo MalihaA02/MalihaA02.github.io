@@ -6,3 +6,98 @@ body {
     color: #35242C;
     font-family: Arial, sans-serif;
 }
+
+
+
+/* =================================
+   HOME SECTION
+================================= */
+
+#home {
+    background-color: #f8afaf;
+    padding: 120px 30px;
+    text-align: center;
+}
+
+/* Home Section Content */
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Decorative Tagline */
+.hero-tagline {
+    color: #A75F3C;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+#home h1 {
+    color: #35242C;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+/* Secondary Heading */
+#home h2 {
+    color: #CD3161;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* Introduction Paragraph */
+.hero-description {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+/* Home Buttons */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* General Button Styling */
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #CD3161;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #D86489;
+    transform: translateY(-3px);
+}
+
+/* Secondary Button */
+.btn-secondary {
+    background-color: #35242C;
+    color: #FFFFFF;
+}
+
+.btn-secondary:hover {
+    background-color: #A75F3C;
+    transform: translateY(-3px);
+}
+
+/* Keyboard Accessibility */
+.btn:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
