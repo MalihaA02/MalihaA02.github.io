@@ -312,9 +312,7 @@ header {
 }
 
 
-/* =================================
-   ABOUT ME SECTION
-================================= */
+/* About me section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 --> */
 
 #about {
     background-color: #F1E8E0;
@@ -494,7 +492,7 @@ header {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    opacity: 0.20;
+    opacity: 0.10;
     z-index: 0;
     pointer-events: none;
 }
@@ -502,4 +500,442 @@ header {
 .social-card-content {
     position: relative;
     z-index: 1;
+}
+
+
+/* Twitch stats section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 --> */
+
+#statistics {
+    background-color: #F8D7AF;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+#statistics h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.stats-intro {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Statistics Cards */
+
+.stat-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 30px 20px;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(53, 36, 44, 0.15);
+}
+
+.stat-card h3 {
+    color: #CD3161;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: #35242C;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.stat-card span {
+    color: #A75F3C;
+    font-size: 13px;
+}
+
+/* Streaming Milestones */
+
+.milestones-container {
+    max-width: 850px;
+    margin: 80px auto;
+    text-align: left;
+}
+
+.milestones-container h3,
+.community-container h3,
+.games-container h3 {
+    color: #35242C;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.milestone {
+    background-color: #FFFFFF;
+    border-left: 5px solid #CD3161;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin-bottom: 18px;
+}
+
+.milestone-date {
+    color: #CD3161;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.milestone h4 {
+    color: #35242C;
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.milestone p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+/* Community Activities */
+
+.community-container {
+    margin: 80px auto;
+}
+
+.community-container > p,
+.games-container > p {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+.community-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 25px 18px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.community-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(53, 36, 44, 0.12);
+}
+
+.community-card h4 {
+    color: #CD3161;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.community-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Games & Content */
+
+.game-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.game-tags span {
+    background-color: #35242C;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* Personal Achievement */
+
+.streaming-highlight {
+    background-color: #CD3161;
+    color: #FFFFFF;
+    border-radius: 18px;
+    padding: 40px 30px;
+    margin-top: 80px;
+}
+
+.streaming-highlight h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.streaming-highlight p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* Mobile Adjustments */
+
+@media (max-width: 576px) {
+
+    #statistics {
+        padding: 65px 18px;
+    }
+
+    #statistics h2 {
+        font-size: 29px;
+    }
+
+    .stat-card h3 {
+        font-size: 32px;
+    }
+
+    .milestones-container {
+        margin: 60px auto;
+    }
+
+    .streaming-highlight {
+        padding: 30px 20px;
+    }
+
+}
+
+
+/* Game Poster Collections 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.games-container {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 15px;
+}
+
+.games-container h3 {
+    color: #35242C;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.games-container > p {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* Poster Grid 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.poster-grid {
+    row-gap: 25px;
+}
+
+.poster-grid > div {
+    display: flex;
+}
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 12px;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(53, 36, 44, 0.15);
+}
+
+.game-poster {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    transition: filter 0.3s ease;
+}
+
+.game-card h4 {
+    color: #35242C;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 14px 3px 5px;
+}
+
+/* Poster Hover Overlay 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.game-overlay {
+    position: absolute;
+    inset: 12px 12px 65px;
+    background-color: rgba(53, 36, 44, 0.88);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 2;
+}
+
+.game-card:hover .game-poster,
+.game-card:focus-within .game-poster {
+    filter: blur(5px);
+}
+
+.game-card:hover .game-overlay,
+.game-card:focus-within .game-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.game-link {
+    display: block;
+    width: 100%;
+    padding: 11px 8px;
+    background-color: #CD3161;
+    color: #FFFFFF;
+    border-radius: 20px;
+    text-decoration: none;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.4;
+    transition: background-color 0.3s ease;
+}
+
+.game-link:hover {
+    background-color: #D86489;
+    color: #FFFFFF;
+}
+
+.game-link:focus-visible {
+    outline: 3px solid #F8D7AF;
+    outline-offset: 3px;
+}
+
+/* Expandable Poster Collections 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.poster-stage {
+    position: relative;
+    text-align: center;
+}
+
+.poster-window {
+    max-height: 550px;
+    overflow: hidden;
+    transition: max-height 0.7s ease;
+}
+
+.poster-stage.is-expanded .poster-window {
+    max-height: 10000px;
+}
+
+.poster-fade {
+    position: absolute;
+    bottom: 65px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(
+        to bottom,
+        rgba(248, 215, 175, 0),
+        #F8D7AF
+    );
+    pointer-events: none;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+}
+
+.poster-divider {
+    width: 80%;
+    height: 2px;
+    background-color: #CD3161;
+    margin: 25px auto 20px;
+    opacity: 0.4;
+}
+
+.poster-toggle {
+    display: inline-block;
+    background-color: #CD3161;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 30px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.poster-toggle:hover {
+    background-color: #D86489;
+    transform: translateY(-3px);
+}
+
+.poster-toggle:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Hide the fade when a collection is expanded */
+.poster-stage.is-expanded .poster-fade {
+    opacity: 0;
+}
+
+/* Mobile Poster Layout 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+@media (max-width: 576px) {
+    .games-container {
+        margin: 55px auto;
+        padding: 0 10px;
+    }
+
+    .games-container h3 {
+        font-size: 23px;
+    }
+
+    .game-card {
+        padding: 8px;
+    }
+
+    .game-card h4 {
+        font-size: 13px;
+    }
+
+    .game-overlay {
+        inset: 8px 8px 55px;
+        gap: 7px;
+        padding: 7px;
+    }
+
+    .game-link {
+        font-size: 10px;
+        padding: 8px 5px;
+    }
+
+    .poster-fade {
+        height: 75px;
+    }
+
+    .poster-toggle {
+        padding: 11px 24px;
+        font-size: 13px;
+    }
 }
