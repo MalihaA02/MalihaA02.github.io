@@ -1,13 +1,32 @@
-
 /* MalBread Creator Portfolio */
 
+/* Website Font Settings */
+:root {
+    --font-heading: "Cooper Black", Georgia, serif;
+    --font-decorative: "Rage Italic", cursive;
+    --font-body: "Poppins", Arial, sans-serif;
+}
+
+/* General Website Styling */
 body {
     background-color: #F1E8E0;
     color: #35242C;
-    font-family: Arial, sans-serif;
+    font-family: var(--font-body);
 }
 
+/* Main Headings */
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: normal;
+}
 
+/* Decorative Phrases and Taglines */
+.hero-tagline,
+.section-tagline {
+    font-family: var(--font-decorative);
+    font-weight: normal;
+    letter-spacing: 1px;
+}
 
 /* =================================
    HOME SECTION
@@ -86,15 +105,71 @@ body {
 }
 
 /* Secondary Button */
-.btn-secondary {
+
+
+
+/* Twitch Button */
+.twitch-btn {
     background-color: #35242C;
     color: #FFFFFF;
+    position: relative;
 }
 
-.btn-secondary:hover {
-    background-color: #A75F3C;
+/* Twitch Logo Above Button */
+.twitch-logo {
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translate(-50%, 8px);
+
+    opacity: 0;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+/* Twitch Button Hover */
+.twitch-btn:hover {
+    background-color: #9146FF;
+    color: #FFFFFF;
     transform: translateY(-3px);
 }
+
+/* Show Logo Above Button */
+.twitch-btn:hover .twitch-logo {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* Keyboard Accessibility */
+.twitch-btn:focus-visible {
+    background-color: #9146FF;
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+.twitch-btn:focus-visible .twitch-logo {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+
+/* Keyboard Accessibility */
+.twitch-btn:focus-visible {
+    background-color: #9146FF;
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+.twitch-btn:focus-visible .twitch-logo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
 
 /* Keyboard Accessibility */
 .btn:focus-visible {
@@ -103,26 +178,26 @@ body {
 }
 
 
+
 /* =================================
-   WEBSITE LOGO
+   WEBSITE BANNER
 ================================= */
 
-.logo-container {
+.banner-container {
     background-color: #F1E8E0;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 25px 20px;
+    padding: 20px;
 }
 
-.site-logo {
-    width: 220px;
-    max-width: 80%;
+.site-banner {
+    width: 100%;
+    max-width: 1100px;
     height: auto;
     display: block;
-
-    
-
+    object-fit: contain;
+}
 
 /* =================================
    ABOUT ME SECTION
@@ -179,4 +254,114 @@ body {
     padding: 20px;
     font-weight: bold;
     margin-top: 35px;
+}
+
+
+
+/* Content & Social Media Section */
+#content {
+    background-color: #FFFFFF;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+#content h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.content-intro {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* YouTube Channel Trailer */
+.trailer-container {
+    max-width: 800px;
+    margin: 50px auto 70px;
+    text-align: center;
+}
+
+.trailer-container h3 {
+    color: #35242C;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.trailer-container p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(53, 36, 44, 0.18);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Social Media Categories */
+.platform-category {
+    color: #CD3161;
+    font-size: 25px;
+    margin-top: 50px;
+    margin-bottom: 25px;
+}
+
+/* Social Media Cards */
+.social-card {
+    display: block;
+    height: 100%;
+    background-color: #F1E8E0;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-decoration: none;
+    color: #35242C;
+    transition: all 0.3s ease;
+}
+
+.social-card h4 {
+    color: #35242C;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.social-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.social-card span {
+    display: inline-block;
+    color: #CD3161;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.social-card:hover {
+    background-color: #F8D7AF;
+    border-color: #CD3161;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(53, 36, 44, 0.12);
+}
+
+.social-card:focus-visible {
+    outline: 3px solid #CD3161;
+    outline-offset: 4px;
 }
