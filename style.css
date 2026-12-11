@@ -34,7 +34,7 @@ h1, h2, h3, h4 {
 
 #home {
     background-color: #F1E8E0;
-    padding: 120px 30px;
+    padding: 90px 30px 45px;
     text-align: center;
 }
 
@@ -193,7 +193,7 @@ h1, h2, h3, h4 {
 
 .site-banner {
     width: 100%;
-    max-width: 1100px;
+    max-width: 1800px;
     height: auto;
     display: block;
     object-fit: contain;
@@ -312,40 +312,142 @@ header {
 }
 
 
+/* Home Baked Goods Illustration 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.hero-baked-goods {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto 0;
+    width: 100%;
+}
 
-/* About Me Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.baked-goods-image {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+}
 
-#about {
+/* Mobile Layout */
+@media (max-width: 576px) {
+    .hero-baked-goods {
+        margin-top: 35px;
+    }
+
+    .baked-goods-image {
+        max-width: 100%;
+    }
+}
+
+
+
+/* About Me Baguette Background 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.about-baguette {
+    position: relative;
     background-color: #F1E8E0;
-    padding: 90px 30px;
+    padding: 5px 10px 90px;
     text-align: center;
+    overflow: hidden;
 }
 
-.about-container {
-    max-width: 850px;
-    margin: 0 auto;
+/* About Me Heading */
+.about-heading {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 35px;
 }
 
-#about h2,
-#about-more h2 {
+#about h2 {
     color: #35242C;
     font-size: 36px;
-    margin-bottom: 30px;
+    margin-bottom: 0;
 }
 
-#about p {
-    font-size: 17px;
-    line-height: 1.8;
-    margin-bottom: 20px;
+/* White Text Box */
+.about-card {
+    max-width: 800px;
+    margin: 0 auto;
+
+    background-color: #FFFFFF;
+    border: 2px solid #D86489;
+    border-radius: 20px;
+    padding: 45px 40px;
+
+    box-shadow: 0 8px 25px rgba(53, 36, 44, 0.15);
 }
 
 #about .about-intro {
     color: #CD3161;
-    font-size: 21px;
+    font-size: 20px;
     font-weight: bold;
-    line-height: 1.7;
+    line-height: 1.8;
     margin-bottom: 25px;
 }
+
+#about .about-card p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* Oversized Baguette Illustration 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.about-baguette-overlay {
+    position: absolute;
+    z-index: 3;
+
+    width: 100%;
+    max-width: none;
+    height: auto;
+
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    transition: opacity 0.5s ease;
+}
+
+.about-baguette-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Desktop Hover */
+@media (hover: hover) and (pointer: fine) {
+    .about-baguette-overlay:hover {
+        opacity: 0.1;
+    }
+}
+
+/* Tap or Keyboard Reveal */
+.about-baguette-overlay.is-revealed {
+    opacity: 0.1;
+}
+
+.about-baguette-overlay:focus-visible {
+    outline: 3px solid #CD3161;
+    outline-offset: 5px;
+    border-radius: 12px;
+}
+
+/* Mobile Layout */
+@media (max-width: 576px) {
+    .about-baguette-overlay {
+        width: 100%;
+    }
+
+    .about-card {
+        padding: 30px 22px;
+    }
+}
+
+
 
 
 /* Beyond the Screen Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */

@@ -121,3 +121,30 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+
+
+/* Interactive About Me Baguette 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const baguette = document.querySelector(".about-baguette-overlay");
+
+    if (baguette) {
+        baguette.addEventListener("click", function () {
+
+            const isRevealed = baguette.classList.toggle("is-revealed");
+
+            baguette.setAttribute("aria-pressed", isRevealed);
+
+            baguette.setAttribute(
+                "aria-label",
+                isRevealed
+                    ? "Hide the About Me text"
+                    : "Reveal the About Me text"
+            );
+
+        });
+    }
+
+});
