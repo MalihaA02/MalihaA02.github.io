@@ -1,3 +1,8 @@
+/* JavaScript Functionality:
+   Handles interactive website features separately from the HTML
+   structure and CSS presentation. */
+
+
 
 // Expandable Game Poster Collections 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞
 

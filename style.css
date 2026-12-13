@@ -9,6 +9,9 @@
 */
 
 
+/* Global Design System:
+   Defines the main colour palette and typography
+   to maintain a consistent visual identity across the website. */
 
 /* Website Font Settings */
 :root {
@@ -300,6 +303,10 @@ header {
     outline: 3px solid #F8D7AF;
     outline-offset: 4px;
 }
+
+/* Responsive Design:
+   Adjusts layouts, spacing, and content sizes for smaller screens
+   to ensure the website remains accessible on mobile devices and tablets. */
 
 /* Mobile Navigation */
 @media (max-width: 768px) {
