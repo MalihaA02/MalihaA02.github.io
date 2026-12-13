@@ -1,0 +1,2187 @@
+/* MalBread Creator Portfolio */
+
+/* Design Choice:
+   I created a consistent colour palette inspired by my MalBread
+   bakery theme. Pink and cream create a warm, welcoming atmosphere,
+   while dark brown provides contrast and improves readability.
+   I also use different fonts to distinguish headings, decorative
+   phrases, and regular body text.
+*/
+
+
+/* Global Design System:
+   Defines the main colour palette and typography
+   to maintain a consistent visual identity across the website. */
+
+/* Website Font Settings */
+:root {
+    --font-heading: "Cooper Black", Georgia, serif;
+    --font-decorative: "Rage Italic", cursive;
+    --font-body: "Poppins", Arial, sans-serif;
+}
+
+/* General Website Styling */
+body {
+    background-color: #F1E8E0;
+    color: #35242C;
+    font-family: var(--font-body);
+}
+
+/* Main Headings */
+h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+    font-weight: normal;
+}
+
+/* Decorative Phrases and Taglines */
+.hero-tagline,
+.section-tagline {
+    font-family: var(--font-decorative);
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+/* =================================
+   HOME SECTION
+================================= */
+
+#home {
+    background-color: #F1E8E0;
+    padding: 90px 30px 45px;
+    text-align: center;
+}
+
+/* Home Section Content */
+.hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Decorative Tagline */
+.hero-tagline {
+    color: #A75F3C;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+#home h1 {
+    color: #35242C;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+/* Secondary Heading */
+#home h2 {
+    color: #CD3161;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+/* Introduction Paragraph */
+.hero-description {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 700px;
+    margin: 0 auto 35px;
+}
+
+/* Home Buttons */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* General Button Styling */
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #CD3161;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #D86489;
+    transform: translateY(-3px);
+}
+
+/* Secondary Button */
+
+
+
+/* Twitch Button */
+.twitch-btn {
+    background-color: #35242C;
+    color: #FFFFFF;
+    position: relative;
+}
+
+/* Twitch Logo Above Button */
+.twitch-logo {
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translate(-50%, 8px);
+
+    opacity: 0;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+/* Twitch Button Hover */
+.twitch-btn:hover {
+    background-color: #9146FF;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+/* Show Logo Above Button */
+.twitch-btn:hover .twitch-logo {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+/* Keyboard Accessibility */
+.twitch-btn:focus-visible {
+    background-color: #9146FF;
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+.twitch-btn:focus-visible .twitch-logo {
+    opacity: 1;
+    transform: translate(-50%, 0);
+}
+
+
+/* Keyboard Accessibility */
+.twitch-btn:focus-visible {
+    background-color: #9146FF;
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+.twitch-btn:focus-visible .twitch-logo {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+/* Keyboard Accessibility */
+.btn:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+
+
+/* =================================
+   WEBSITE BANNER
+================================= */
+
+.banner-container {
+    background-color: #D86489;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0px;
+}
+
+.site-banner {
+    width: 100%;
+    max-width: 1800px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+
+/* =================================
+   NAVIGATION MENU
+================================= */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: #35242C;
+    box-shadow: 0 3px 12px rgba(53, 36, 44, 0.15);
+}
+
+.main-nav {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+/* MalBread Navigation Logo */
+.nav-logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.nav-logo-img {
+    width: 280px;
+    height: 50px;
+    object-fit: contain;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.nav-logo:hover .nav-logo-img {
+    transform: scale(1.05);
+}
+
+/* Navigation Links */
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    display: block;
+    color: #FFFFFF;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 10px 12px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+/* Navigation Hover Effect */
+.nav-links a:hover {
+    color: #FFFFFF;
+    background-color: #CD3161;
+}
+
+/* Highlighted Contact Link */
+.nav-links .nav-contact {
+    background-color: #CD3161;
+    color: #FFFFFF;
+    padding: 10px 18px;
+}
+
+.nav-links .nav-contact:hover {
+    background-color: #D86489;
+}
+
+/* Keyboard Accessibility */
+.nav-links a:focus-visible,
+.nav-logo:focus-visible {
+    outline: 3px solid #F8D7AF;
+    outline-offset: 4px;
+}
+
+/* Responsive Design:
+   Adjusts layouts, spacing, and content sizes for smaller screens
+   to ensure the website remains accessible on mobile devices and tablets. */
+
+/* Mobile Navigation */
+@media (max-width: 768px) {
+
+    .main-nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 5px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+}
+
+
+/* Home Baked Goods Illustration 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.hero-baked-goods {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto 0;
+    width: 100%;
+}
+
+.baked-goods-image {
+    display: block;
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Mobile Layout */
+@media (max-width: 576px) {
+    .hero-baked-goods {
+        margin-top: 35px;
+    }
+
+    .baked-goods-image {
+        max-width: 100%;
+    }
+}
+
+
+
+/* About Me Baguette Background 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.about-baguette {
+    position: relative;
+    background-color: #F1E8E0;
+    padding: 5px 10px 90px;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* About Me Heading */
+.about-heading {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 35px;
+}
+
+#about h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 0;
+}
+
+/* White Text Box */
+.about-card {
+    max-width: 800px;
+    margin: 0 auto;
+
+    background-color: #FFFFFF;
+    border: 2px solid #D86489;
+    border-radius: 20px;
+    padding: 45px 40px;
+
+    box-shadow: 0 8px 25px rgba(53, 36, 44, 0.15);
+}
+
+#about .about-intro {
+    color: #CD3161;
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+#about .about-card p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* Oversized Baguette Illustration 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.about-baguette-overlay {
+    position: absolute;
+    z-index: 3;
+
+    width: 100%;
+    max-width: none;
+    height: auto;
+
+    top: 48%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    transition: opacity 0.5s ease;
+}
+
+.about-baguette-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Desktop Hover */
+@media (hover: hover) and (pointer: fine) {
+    .about-baguette-overlay:hover {
+        opacity: 0.1;
+    }
+}
+
+/* Tap or Keyboard Reveal */
+.about-baguette-overlay.is-revealed {
+    opacity: 0.1;
+}
+
+.about-baguette-overlay:focus-visible {
+    outline: 3px solid #CD3161;
+    outline-offset: 5px;
+    border-radius: 12px;
+}
+
+/* Mobile Layout */
+@media (max-width: 576px) {
+    .about-baguette-overlay {
+        width: 100%;
+    }
+
+    .about-card {
+        padding: 30px 22px;
+    }
+}
+
+
+
+
+/* Beyond the Screen Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+#about-more {
+    padding: 90px 30px;
+    text-align: center;
+}
+
+.about-more-container {
+    max-width: 850px;
+    margin: 0 auto;
+    background-color: rgba(255, 255, 255, 0.94);
+    border: 2px solid #D86489;
+    border-radius: 18px;
+    padding: 40px;
+    box-shadow: 0 5px 18px rgba(53, 36, 44, 0.12);
+}
+
+#about-more p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #35242C;
+}
+
+.about-highlight {
+    background-color: #F8D7AF;
+    border-left: 5px solid #CD3161;
+    border-radius: 8px;
+    padding: 20px;
+    font-weight: bold;
+    margin-top: 35px;
+    margin-bottom: 0;
+}
+
+
+/* Mobile Layout 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+@media (max-width: 576px) {
+
+    #about,
+    #about-more {
+        padding: 65px 18px;
+    }
+
+    #about h2,
+    #about-more h2 {
+        font-size: 29px;
+    }
+
+    #about .about-intro {
+        font-size: 18px;
+    }
+
+    .about-more-container {
+        padding: 25px 20px;
+    }
+
+    #about p,
+    #about-more p {
+        font-size: 15px;
+    }
+
+}
+
+
+
+
+/* Content & Social Media Section */
+#content {
+    background-color: #FFFFFF;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+#content h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.content-intro {
+    max-width: 700px;
+    margin: 0 auto 50px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* YouTube Channel Trailer */
+.trailer-container {
+    max-width: 800px;
+    margin: 50px auto 70px;
+    text-align: center;
+}
+
+.trailer-container h3 {
+    color: #35242C;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.trailer-container p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(53, 36, 44, 0.18);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Social Media Categories */
+.platform-category {
+    color: #CD3161;
+    font-size: 25px;
+    margin-top: 50px;
+    margin-bottom: 25px;
+}
+
+/* Social Media Cards */
+.social-card {
+    display: block;
+    height: 100%;
+    background-color: #F1E8E0;
+    border: 2px solid transparent;
+    border-radius: 15px;
+    padding: 30px 20px;
+    text-decoration: none;
+    color: #35242C;
+    transition: all 0.3s ease;
+}
+
+.social-card h4 {
+    color: #35242C;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.social-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.social-card span {
+    display: inline-block;
+    color: #CD3161;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.social-card:hover {
+    background-color: #F8D7AF;
+    border-color: #CD3161;
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(53, 36, 44, 0.12);
+}
+
+.social-card:focus-visible {
+    outline: 3px solid #CD3161;
+    outline-offset: 4px;
+}
+
+/* Social Media Logo Watermarks */
+
+.social-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.social-logo-bg {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 0.10;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.social-card-content {
+    position: relative;
+    z-index: 1;
+}
+
+
+
+/* Social Media Sneak Peek Galleries 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.sneak-peek {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Sneak Peek Button */
+.sneak-peek summary {
+    display: inline-block;
+    background-color: #F8D7AF;
+    color: #CD3161;
+    border: 2px solid #D86489;
+    border-radius: 25px;
+    padding: 9px 16px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    transition: all 0.3s ease;
+}
+
+.sneak-peek summary::-webkit-details-marker {
+    display: none;
+}
+
+.sneak-peek summary::after {
+    content: " +";
+}
+
+.sneak-peek[open] summary::after {
+    content: " −";
+}
+
+.sneak-peek summary:hover {
+    background-color: #CD3161;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.sneak-peek summary:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Sneak Peek Slide Animation */
+.sneak-peek-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin: 0 auto;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-20px);
+    transition: max-height 0.6s ease,
+                opacity 0.5s ease,
+                transform 0.6s ease,
+                margin 0.6s ease;
+}
+
+.sneak-peek[open] .sneak-peek-gallery {
+    max-height: 500px;
+    opacity: 1;
+    transform: translateY(0);
+    margin: 25px auto 40px;
+}
+
+/* Smooth Sneak Peek Closing Animation 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.sneak-peek.closing .sneak-peek-gallery {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-20px);
+    margin: 0 auto;
+}
+
+
+/* Video Thumbnails */
+.sneak-peek-gallery a {
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.sneak-peek-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.sneak-peek-gallery a:hover img {
+    transform: scale(1.05);
+}
+
+.sneak-peek-gallery a:focus-visible {
+    outline: 3px solid #CD3161;
+    outline-offset: 3px;
+}
+
+
+/* Instagram Sneak Peek Animation 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.instagram-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-20px);
+    margin: 0 auto;
+    transition: max-height 0.6s ease,
+                opacity 0.5s ease,
+                transform 0.6s ease,
+                margin 0.6s ease;
+}
+
+.sneak-peek[open] .instagram-preview-grid {
+    max-height: 2000px;
+    opacity: 1;
+    transform: translateY(0);
+    margin: 25px auto 40px;
+}
+
+.instagram-preview-grid .instagram-media {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+}
+
+@media (max-width: 900px) {
+    .instagram-preview-grid {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+    }
+}
+
+
+/* Gaming Video Hover Effects 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.video-preview {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.video-preview img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* YouTube Button */
+.video-preview-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -40%);
+    background-color: #CD3161;
+    color: #FFFFFF;
+    padding: 12px 18px;
+    border-radius: 25px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Thumbnail Hover Effect */
+.video-preview:hover img {
+    opacity: 0.55;
+    transform: scale(1.03);
+}
+
+/* Reveal YouTube Button */
+.video-preview:hover .video-preview-button,
+.video-preview:focus-visible .video-preview-button {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%);
+}
+
+/* Keyboard Accessibility */
+.video-preview:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Keep Button Visible on Touchscreens */
+@media (hover: none) {
+    .video-preview-button {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, -50%);
+    }
+
+    .video-preview img {
+        opacity: 0.75;
+    }
+}
+
+/* Mobile Layout */
+@media (max-width: 576px) {
+    .sneak-peek-gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .sneak-peek[open] .sneak-peek-gallery {
+        max-height: 1200px;
+    }
+}
+
+
+
+
+/* Twitch stats section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 --> */
+
+#statistics {
+    background-color: #F8D7AF;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+#statistics h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.stats-intro {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Statistics Cards */
+
+.stat-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 30px 20px;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(53, 36, 44, 0.15);
+}
+
+.stat-card h3 {
+    color: #CD3161;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    color: #35242C;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.stat-card span {
+    color: #A75F3C;
+    font-size: 13px;
+}
+
+/* Streaming Milestones */
+
+.milestones-container {
+    max-width: 850px;
+    margin: 80px auto;
+    text-align: left;
+}
+
+.milestones-container h3,
+.community-container h3,
+.games-container h3 {
+    color: #35242C;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.milestone {
+    background-color: #FFFFFF;
+    border-left: 5px solid #CD3161;
+    border-radius: 10px;
+    padding: 20px 25px;
+    margin-bottom: 18px;
+}
+
+.milestone-date {
+    color: #CD3161;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.milestone h4 {
+    color: #35242C;
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.milestone p {
+    margin: 0;
+    line-height: 1.7;
+}
+
+/* Community Activities */
+
+.community-container {
+    margin: 80px auto;
+}
+
+.community-container > p,
+.games-container > p {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    line-height: 1.8;
+}
+
+.community-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 25px 18px;
+    height: 100%;
+    transition: all 0.3s ease;
+}
+
+.community-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(53, 36, 44, 0.12);
+}
+
+.community-card h4 {
+    color: #CD3161;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.community-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.live-community-row {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.live-community-row > div {
+    flex: 0 0 33.333333%;
+    max-width: 400px;
+}
+
+/* Games & Content */
+
+.game-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.game-tags span {
+    background-color: #35242C;
+    color: #FFFFFF;
+    padding: 12px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* Personal Achievement */
+
+.streaming-highlight {
+    background-color: #CD3161;
+    color: #FFFFFF;
+    border-radius: 18px;
+    padding: 40px 30px;
+    margin-top: 80px;
+}
+
+.streaming-highlight h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.streaming-highlight p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* Mobile Adjustments */
+
+@media (max-width: 576px) {
+
+    #statistics {
+        padding: 65px 18px;
+    }
+
+    #statistics h2 {
+        font-size: 29px;
+    }
+
+    .stat-card h3 {
+        font-size: 32px;
+    }
+
+    .milestones-container {
+        margin: 60px auto;
+    }
+
+    .streaming-highlight {
+        padding: 30px 20px;
+    }
+
+}
+
+
+/* Game Poster Collections 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.games-container {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 15px;
+}
+
+.games-container h3 {
+    color: #35242C;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.games-container > p {
+    max-width: 750px;
+    margin: 0 auto 35px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* Game Genre Subsections 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.game-genre {
+    margin-top: 55px;
+    margin-bottom: 25px;
+    text-align: left;
+    border-left: 5px solid #CD3161;
+    padding: 12px 20px;
+    background-color: #F1E8E0;
+    border-radius: 8px;
+}
+
+.game-genre h3 {
+    color: #35242C;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.game-genre p {
+    color: #A75F3C;
+    font-size: 15px;
+    margin-bottom: 0;
+    line-height: 1.7;
+}
+
+/* Mobile Layout 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+@media (max-width: 576px) {
+    .game-genre {
+        margin-top: 40px;
+        padding: 12px 15px;
+    }
+
+    .game-genre h3 {
+        font-size: 21px;
+    }
+}
+
+/* Poster Grid 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.poster-grid {
+    row-gap: 25px;
+}
+
+.poster-grid > div {
+    display: flex;
+}
+
+.game-card {
+    position: relative;
+    overflow: hidden;
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 12px;
+    width: 100%;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(53, 36, 44, 0.15);
+}
+
+.game-poster {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+    transition: filter 0.3s ease;
+}
+
+.game-card h4 {
+    color: #35242C;
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 14px 3px 5px;
+}
+
+.game-genre {
+    width: 100%;
+    display: block;
+    margin: 35px auto 20px;
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+.game-genre h5 {
+    width: 100%;
+    display: block;
+    text-align: center !important;
+    color: #A75F3C;
+    background: transparent;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0 auto;
+}
+/* Poster Hover Overlay 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.game-overlay {
+    position: absolute;
+    inset: 12px 12px 65px;
+    background-color: rgba(53, 36, 44, 0.88);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 2;
+}
+
+.game-card:hover .game-poster,
+.game-card:focus-within .game-poster {
+    filter: blur(5px);
+}
+
+.game-card:hover .game-overlay,
+.game-card:focus-within .game-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.game-link {
+    display: block;
+    width: 100%;
+    padding: 11px 8px;
+    background-color: #CD3161;
+    color: #FFFFFF;
+    border-radius: 20px;
+    text-decoration: none;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 1.4;
+    transition: background-color 0.3s ease;
+}
+
+.game-link:hover {
+    background-color: #D86489;
+    color: #FFFFFF;
+}
+
+.game-link:focus-visible {
+    outline: 3px solid #F8D7AF;
+    outline-offset: 3px;
+}
+
+/* Expandable Poster Collections 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.poster-stage {
+    position: relative;
+    text-align: center;
+}
+
+.poster-window {
+    max-height: 550px;
+    overflow: hidden;
+    transition: max-height 0.7s ease;
+}
+
+.poster-stage.is-expanded .poster-window {
+    max-height: 10000px;
+}
+
+.poster-fade {
+    position: absolute;
+    bottom: 95px;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(
+        to bottom,
+        rgba(248, 215, 175, 0),
+        #F8D7AF
+    );
+    pointer-events: none;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+}
+
+.poster-divider {
+    width: 80%;
+    height: 2px;
+    background-color: #CD3161;
+    margin: 25px auto 20px;
+    opacity: 0.4;
+}
+
+.poster-toggle {
+    display: inline-block;
+    background-color: #CD3161;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 30px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.poster-toggle:hover {
+    background-color: #D86489;
+    transform: translateY(-3px);
+}
+
+.poster-toggle:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Hide the fade when a collection is expanded */
+.poster-stage.is-expanded .poster-fade {
+    opacity: 0;
+}
+
+/* Mobile Poster Layout 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+@media (max-width: 576px) {
+    .games-container {
+        margin: 55px auto;
+        padding: 0 10px;
+    }
+
+    .games-container h3 {
+        font-size: 23px;
+    }
+
+    .game-card {
+        padding: 8px;
+    }
+
+    .game-card h4 {
+        font-size: 13px;
+    }
+
+    .game-overlay {
+        inset: 8px 8px 55px;
+        gap: 7px;
+        padding: 7px;
+    }
+
+    .game-link {
+        font-size: 10px;
+        padding: 8px 5px;
+    }
+
+    .poster-fade {
+        height: 75px;
+    }
+
+    .poster-toggle {
+        padding: 11px 24px;
+        font-size: 13px;
+    }
+}
+
+/* Brand Partnerships & Collaborations Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+#partnerships {
+    background-color: #F1E8E0;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+.partnership-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+#partnerships h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.partnership-intro {
+    max-width: 800px;
+    margin: 0 auto 55px;
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+/* Partnership Statistics 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.partnership-stats {
+    margin-bottom: 85px;
+}
+
+.partnership-stat-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 28px 15px;
+    height: 100%;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.partnership-stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.partnership-stat-card h3 {
+    color: #CD3161;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.partnership-stat-card p {
+    color: #35242C;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.partnership-stat-card span {
+    color: #A75F3C;
+    font-size: 12px;
+}
+
+/* Collaboration Opportunities 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+
+/* Let's Collaborate Grid 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.collaboration-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 950px;
+    margin: 50px auto;
+    align-items: stretch;
+}
+
+/* Collaboration White Cards */
+.collaboration-card {
+    aspect-ratio: 1 / 1;
+    background-color: #FFFFFF;
+    border: 2px solid #D86489;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.collaboration-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(53, 36, 44, 0.15);
+}
+
+.collaboration-card h4 {
+    color: #CD3161;
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.collaboration-card p {
+    color: #35242C;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* Bakery Illustrations */
+.collaboration-image {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.collaboration-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Mobile Single Column */
+@media (max-width: 576px) {
+    .collaboration-grid {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+        gap: 15px;
+    }
+
+    .collaboration-card,
+    .collaboration-image {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+    }
+
+    .collaboration-card {
+        padding: 25px;
+    }
+
+    .collaboration-card h4 {
+        font-size: 18px;
+    }
+
+    .collaboration-card p {
+        font-size: 14px;
+    }
+}
+
+
+/* Partnership Contact Call to Action 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.partnership-contact {
+    background-color: #F8D7AF;
+    border-radius: 20px;
+    padding: 45px 25px;
+}
+
+.partnership-contact h3 {
+    color: #35242C;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.partnership-contact p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.partnership-button {
+    display: inline-block;
+    background-color: #CD3161;
+    color: #FFFFFF;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: "Poppins", Arial, sans-serif;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.partnership-button:hover {
+    background-color: #D86489;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.partnership-button:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Mobile Layout 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+@media (max-width: 576px) {
+
+    #partnerships {
+        padding: 65px 18px;
+    }
+
+    #partnerships h2 {
+        font-size: 29px;
+    }
+
+    .partnership-stat-card {
+        padding: 22px 10px;
+    }
+
+    .partnership-stat-card h3 {
+        font-size: 28px;
+    }
+
+    .collaboration-card {
+        padding: 25px 18px;
+    }
+
+    .partnership-contact {
+        padding: 35px 20px;
+    }
+
+}
+
+
+
+/* Frequently Asked Questions Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+#faq {
+    background-color: #FFFFFF;
+    padding: 90px 30px;
+}
+
+.faq-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#faq > .faq-container > .section-tagline,
+#faq h2,
+.faq-intro {
+    text-align: center;
+}
+
+#faq h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.faq-intro {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* FAQ Categories 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.faq-category {
+    color: #CD3161;
+    font-size: 25px;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+/* Bootstrap Accordion 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+#faq .accordion-item {
+    border: 1px solid #E5D5CC;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    overflow: hidden;
+}
+
+#faq .accordion-button {
+    background-color: #F1E8E0;
+    color: #35242C;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 20px 22px;
+    box-shadow: none;
+}
+
+#faq .accordion-button:not(.collapsed) {
+    background-color: #F8D7AF;
+    color: #CD3161;
+}
+
+#faq .accordion-button::after {
+    filter: none;
+}
+
+#faq .accordion-button:focus {
+    border-color: #CD3161;
+    box-shadow: 0 0 0 3px rgba(205, 49, 97, 0.2);
+}
+
+#faq .accordion-body {
+    background-color: #FFFFFF;
+    color: #35242C;
+    font-size: 15px;
+    line-height: 1.9;
+    padding: 22px;
+}
+
+#faq .accordion-body a {
+    color: #CD3161;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+#faq .accordion-body a:hover {
+    color: #A75F3C;
+}
+
+/* Mobile Layout 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+@media (max-width: 576px) {
+
+    #faq {
+        padding: 65px 18px;
+    }
+
+    #faq h2 {
+        font-size: 29px;
+    }
+
+    .faq-category {
+        font-size: 22px;
+        margin-top: 35px;
+    }
+
+    #faq .accordion-button {
+        font-size: 14px;
+        padding: 16px;
+    }
+
+    #faq .accordion-body {
+        font-size: 14px;
+        padding: 18px;
+    }
+
+}
+
+
+/* Contact Me section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+#contact {
+    background-color: #F8D7AF;
+    padding: 90px 30px;
+    text-align: center;
+}
+
+.contact-container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+#contact h2 {
+    color: #35242C;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contact-intro {
+    max-width: 700px;
+    margin: 0 auto 45px;
+    padding: 22px 30px;
+    background-color: #F8D7AF;
+    color: #35242C;
+    border: 2px solid #D86489;
+    border-radius: 18px;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.8;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.12);
+}
+
+/* Email Contact Card 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.contact-card {
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    padding: 40px 30px;
+    margin-bottom: 45px;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+}
+
+.contact-card h3,
+.contact-socials h3 {
+    color: #A75F3C;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.contact-email {
+    display: inline-block;
+    background-color: #CD3161;
+    color: #FFFFFF;
+    padding: 14px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 15px 0;
+    transition: all 0.3s ease;
+}
+
+.contact-email:hover {
+    background-color: #D86489;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.contact-address {
+    color: #A75F3C;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Social Media Contact 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.contact-socials {
+    padding: 20px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-social-link {
+    display: inline-block;
+    background-color: #35242C;
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.contact-social-link:hover {
+    background-color: #CD3161;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.contact-email:focus-visible,
+.contact-social-link:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Mobile Layout 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+@media (max-width: 576px) {
+
+    #contact {
+        padding: 65px 18px;
+    }
+
+    #contact h2 {
+        font-size: 29px;
+    }
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+
+    .contact-card h3,
+    .contact-socials h3 {
+        font-size: 22px;
+    }
+
+}
+
+/* Repeating Bakery Background 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.bakery-pattern {
+    background-image: url("images/Continous Background.png");
+    background-repeat: repeat;
+    background-position: top left;
+    background-size: contain;
+}
+
+
+/* Footer section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.site-footer {
+    background-color: #35242C;
+    color: #FFFFFF;
+    padding: 45px 25px 25px;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.site-footer h2 {
+    color: #F8D7AF;
+    font-family: "Cooper Black", Georgia, serif;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.footer-tagline {
+    color: #D86489;
+    font-family: "Rage Italic", cursive;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.footer-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    margin-bottom: 30px;
+}
+
+.footer-nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #F8D7AF;
+}
+
+.footer-nav a:focus-visible {
+    outline: 2px solid #F8D7AF;
+    outline-offset: 4px;
+}
+
+.footer-divider {
+    width: 100%;
+    height: 1px;
+    background-color: #A75F3C;
+    margin: 20px auto;
+}
+
+.footer-copyright {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.footer-message {
+    color: #F8D7AF;
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 576px) {
+    .site-footer {
+        padding: 35px 18px 20px;
+    }
+
+    .site-footer h2 {
+        font-size: 27px;
+    }
+
+    .footer-nav {
+        gap: 15px;
+    }
+}
+
+
+/* Floating Back to Top Button 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 9999;
+
+    display: block;
+    width: 85px;
+    height: 85px;
+
+    transition: transform 0.3s ease;
+}
+
+.back-to-top-icon {
+    width: 120%;
+    height: 120%;
+    object-fit: contain;
+    display: block;
+}
+
+.back-to-top:hover {
+    transform: translateY(-5px) scale(1.08);
+}
+
+.back-to-top:focus-visible {
+    outline: 3px solid #CD3161;
+    outline-offset: 4px;
+    border-radius: 10px;
+}
+
+@media (max-width: 576px) {
+    .back-to-top {
+        width: 65px;
+        height: 65px;
+        bottom: 18px;
+        right: 18px;
+    }
+}
+
+
+/* Explore My Content Button 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.explore-btn {
+    position: relative;
+}
+
+/* Remove Bootstrap's Default Button Outline, there was a weird purple border */
+
+.explore-btn,
+.explore-btn:focus {
+    border: none;
+    box-shadow: none;
+}
+
+.explore-btn:focus-visible {
+    background-color: #FF0000;
+    color: #FFFFFF;
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+    box-shadow: none;
+}
+
+.explore-icons {
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translate(-50%, 8px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.explore-icon {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+/* Show icons on hover */
+
+.explore-btn:hover .explore-icons,
+.explore-btn:focus-visible .explore-icons {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+}
+
+/* Button hover */
+
+.explore-btn:hover {
+    background-color: #FF0000;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+.explore-btn:focus-visible {
+    background-color: #FF0000;
+    color: #FFFFFF;
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+
+
+/* Home Introduction and Globe 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.hero-location-container {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: 35px;
+    max-width: 950px;
+    margin: 0 auto 35px;
+    text-align: left;
+}
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.hero-description p {
+    margin: 0;
+}
+
+.hero-description strong {
+    color: #CD3161;
+}
+
+.hero-globe {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* Simple Montréal Globe 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.hero-globe {
+    width: 100%;
+    max-width: 330px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#montreal-globe {
+    width: 100%;
+    height: 330px;
+}
+
+.globe-location {
+    color: #CD3161;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+
+
+/* Instagram Post Previews 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.instagram-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 35px auto 40px;
+    align-items: start;
+}
+
+/* Keep Instagram embeds within their columns */
+.instagram-preview-grid .instagram-media {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+}
+
+@media (max-width: 900px) {
+    .instagram-preview-grid {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+    }
+}

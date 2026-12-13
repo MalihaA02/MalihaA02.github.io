@@ -1,0 +1,2122 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MalBread Creator Portfolio</title>
+
+    <!-- Making sure Bootstrap CSS is connected -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Connecting CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- Semantic Structure:
+     Each section has its own ID to organize the content
+     and allow navigation through the website menu. -->
+     
+<body>
+
+    <!-- Website Banner -->
+    <div class="banner-container">
+        <img src="images/Malbread-Banner-Welcome-bakery.png"
+            alt="MalBread bakery-themed banner displaying the words 'Welcome to the Bakery', the MalBread logo, and social media icons."
+            class="site-banner">
+    </div>
+
+
+
+    <!-- THe Nav Bar -->
+    <header>
+        <nav class="main-nav">
+            <a href="#home" class="nav-logo">
+                <img src="images/malbread-logo.png"
+                    alt="MalBread home"
+                    class="nav-logo-img">
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#content">Content</a></li>
+                <li><a href="#statistics">Statistics</a></li>
+                <li><a href="#partnerships">Partnerships</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="nav-contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+
+    
+<!-- Home Section -->
+    <section id="home">
+
+        <div class="hero-content">
+
+            <p class="hero-tagline">BAKING MEMORIES, ONE GAME AT A TIME!</p>
+
+            <h1>Welcome to MalBread's Bakery!</h1>
+
+            <h2>Variety Streamer | Content Creator | Gamer</h2>
+
+            <!--OLD DESCRIPTION - kept for reference
+                <p class="hero-description">
+                I'm MalBread, a variety streamer and content creator
+                who loves gaming, sharing experiences, and building
+                a cozy community. From livestreams to gaming
+                adventures and movie reactions, there's always
+                something happening!
+            </p> -->
+
+
+            <!-- Home Introduction and Location 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <div class="hero-location-container">
+
+                <!-- Introduction on the Left -->
+                <div class="hero-description">
+                    <p>
+                        Hi! I'm MalBread, a variety streamer and content creator
+                        based in <strong>Montréal, Canada!</strong>
+                        I love gaming, sharing experiences, and building
+                        a cozy community. From livestreams to gaming
+                        adventures and movie reactions, there's always
+                        something happening!
+                    </p>
+                </div>
+
+                <!-- Interactive Globe on the Right -->
+                <div class="hero-globe">
+                    <div id="montreal-globe"></div>
+                    <p class="globe-location">📍 Montréal, Canada</p>
+                </div>
+
+            </div>
+
+
+            
+            <div class="hero-buttons">
+
+                <!-- Explore My Content Button -->
+                <a href="#content" class="btn btn-primary explore-btn">
+                    <span>Explore My Content</span>
+                    <span class="explore-icons">
+                        <img src="images/logos/youtube.png" alt="Youtube logo" class="explore-icon">
+                        <img src="images/logos/tiktok.png" alt="TikTok logo" class="explore-icon">
+                        <img src="images/logos/patreon.png" alt="Patreon logo" class="explore-icon">
+                    </span>
+
+                </a>
+
+                <!-- Catch Me Live on Twitch Button -->
+                <a href="https://www.twitch.tv/malbread"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary twitch-btn">
+
+                    <img src="images/twitch-logo.png"
+                        alt="Twitch logo"
+                        class="twitch-logo">
+                    <span>Catch Me Live on Twitch!</span>
+
+                </a>
+
+            </div>
+
+            <!-- Baked Goods Illustration 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <div class="hero-baked-goods">
+                <img src="images/Baked-goods.png"
+                    alt="Hand-drawn collection of baked goods"
+                    class="baked-goods-image">
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MalBread About Me Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+    <section id="about" class="about-baguette">
+
+        <div class="about-heading">
+            <p class="section-tagline">THE MAL BEHIND THE BREAD</p>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-card">
+
+            <p class="about-intro">
+                Just an introverted girl looking to connect with 
+                like-minded people around the world. Little did I know, 
+                I'd build my own little corner of the internet!
+            </p>
+
+            <p>
+                My streaming journey began in April 2021, during the pandemic while I was pursuing my university studies. 
+                At the time, I was looking for a social outlet where I could connect with others and share my love of gaming.
+            </p>
+
+            <p>
+                What started as a way to meet new people quickly became a creative passion. 
+                Streaming gave me a space to express my playful side, explore my creativity, and build something of my own.
+            </p>
+
+            <p>
+                Over time, what began as a small personal project grew into a community filled with shared gaming adventures, 
+                laughter, and memorable experiences. And that's how the MalBread bakery began!
+            </p>
+
+        </div>
+
+        <button
+            type="button"
+            class="about-baguette-overlay"
+            aria-label="Reveal the About Me text"
+            aria-pressed="false">
+
+            <img src="images/baguette.png"
+                alt="image of a baguette"
+                class="about-baguette-image">
+
+        </button>
+
+    </section>
+
+
+    <!-- Beyond the Screen Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+    <section id="about-more" class="bakery-pattern">
+
+        <div class="about-more-container">
+
+            <p class="section-tagline">A LITTLE MORE ABOUT ME</p>
+
+            <h2>Beyond the Screen</h2>
+
+            <p>
+                There's more to me than gaming and livestreaming! When I'm not creating content, 
+                I love getting lost in a good book, catching up on manga, watching movies, 
+                or discovering a new anime.
+            </p>
+
+            <p>
+                I'm also a big fan of personal challenges. 
+                I enjoy setting goals like reading 52 books and watching 100 movies in a year. 
+                I even have an anime-watching goal of my own!
+            </p>
+
+            
+            <p class="about-highlight">
+                Whether it's discovering a new story, adding another book to my 
+                collection, or finding my next favourite movie, 
+                I'm always looking for something new to enjoy.
+            </p>
+
+            <p>
+                Psssst... Here's a lil secret: From the illustrations to the website itself, this little corner of the internet was designed, illustrated, and built by me!
+            </p>
+        </div>
+
+    </section>
+
+
+
+    <!-- OLD ABOUT ME!!! -->
+    <!-- <section id="about">
+
+        <div class="about-container">
+
+            <p class="section-tagline">THE MAL BEHIND THE BREAD</p>
+
+            <h2>About Me</h2>
+
+            <p class="about-intro">
+                Hey! I'm MalBread, a variety streamer, content creator,
+                and gamer who loves sharing memorable experiences
+                with an amazing online community.
+            </p>
+
+            <p>
+                I've been streaming on Twitch for over five years,
+                creating a space where people can come together,
+                enjoy games, share laughs, and connect with one another.
+                Whether I'm exploring a new game, reacting to a movie,
+                or playing with friends, I enjoy making content
+                that brings people together.
+            </p>
+
+            <p>
+                My content ranges from gaming livestreams and first
+                playthroughs to movie reactions, gaming videos,
+                and community events. I enjoy trying new things
+                and keeping my content varied, entertaining,
+                and welcoming to everyone!
+            </p>
+
+            <p class="about-highlight">
+                My goal is simple: create a fun, welcoming community
+                where everyone can feel at home.
+            </p>
+
+        </div>
+
+    </section> -->
+
+
+
+<!-- Design Choice:
+     I used the Bootstrap Grid System to organize the social media
+     cards into responsive columns. This allows the layout to adjust
+     automatically to different screen sizes, making the website
+     easier to navigate on desktops, tablets, and mobile devices.
+-->
+
+
+    <!-- Content & Social Media Section -->
+    <section id="content">
+
+        <div class="container">
+
+            <p class="section-tagline">FIND YOUR NEXT FAVOURITE CORNER</p>
+
+            <h2>Content & Social Media</h2>
+
+            <p class="content-intro">
+                From gaming adventures and livestreams to movie
+                reactions and community activities, there are
+                plenty of ways to follow along!
+            </p>
+
+
+            <!-- YouTube Channel Trailer -->
+            <div class="trailer-container">
+
+                <h3>Get to Know MalBread!</h3>
+
+                <p>
+                    A little preview of the games, laughs and adventures
+                    waiting for you at the bakery!
+                </p>
+
+                <div class="video-wrapper">
+                    <iframe
+                        src="https://www.youtube.com/embed/upG17WeVC8o"
+                        title="MalBread YouTube Channel Trailer"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+            </div>
+
+
+            <!-- Streaming and community 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+
+            <div class="row g-4 justify-content-center live-community-row">
+            <!-- <h3 class="platform-category">Live Streaming & Community</h3> -->
+
+            <!-- <div class="row g-4">
+
+                <!-- Twitch -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.twitch.tv/malbread"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/twitch.png"
+                            alt="Twitch Logo"
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Twitch</h4>
+                            <p>Join my livestreams, gaming sessions and special events.</p>
+                            <span>Visit my Twitch channel →</span>
+                        </div>
+
+                    </a>
+                </div>
+            
+
+                <!-- Discord -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://discord.gg/NxrDTvcrms"
+                    class="social-card"
+                    target="_blank"
+                    rel="noopener noreferrer">
+
+                        <img src="images/logos/discord.png"
+                            alt="Discord Logo"
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Discord</h4>
+                            <p>Connect with the community, join movie nights and get stream notifications.</p>
+                            <span>Join the community →</span>
+                        </div>
+
+                    </a>
+                </div>
+
+            </div>
+
+
+            <!-- Gamign content 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+
+            <h3 class="platform-category">Gaming Content</h3>
+
+            <div class="row g-4">
+                <!-- Backloggd -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://backloggd.com/u/MalBread/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/backloggd.png"
+                            alt="Backloggd logo"
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Backloggd</h4>
+                            <p>Explore my gaming experiences, ratings and reviews.</p>
+                            <span>Explore my games →</span>
+                        </div>
+
+                    </a>
+                </div>
+
+
+                <!-- Gaming - MalBreadTV -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.youtube.com/@MalBreadTV"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/youtube.png"
+                            alt="Youtube Logo"
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Gaming - MalBreadTV</h4>
+                            <p>Watch gaming videos, first playthroughs and edited adventures.</p>
+                            <span>Watch my videos →</span>
+                        </div>
+
+                    </a>
+
+                    
+                </div>
+
+
+                <!-- TikTok -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.tiktok.com/@malbread_?lang=en"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/tiktok.png"
+                            alt="TikTok Logo"
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>TikTok</h4>
+                            <p>Catch short clips, funny moments and stream highlights.</p>
+                            <span>Watch my clips →</span>
+                        </div>
+
+                    </a>
+                </div>
+
+
+                <!-- Gaming Videos Sneak Peek 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+                <details class="sneak-peek">
+                    <summary>MalBreadTV Gaming Sneak Peek!</summary>                   
+                        <div class="sneak-peek-gallery">
+
+                            <!-- Gaming Video 1 -->
+                            <a href="https://youtu.be/IfifA7d-gcc"
+                            target="_blank" rel="noopener noreferrer"
+                            class="video-preview">
+
+                                <img src="https://img.youtube.com/vi/IfifA7d-gcc/hqdefault.jpg"
+                                    alt="MalBreadTV gaming video preview 1">
+
+                                <span class="video-preview-button">▶ Watch on YouTube</span>
+                            </a>
+
+                            <!-- Gaming Video 2 -->
+                            <a href="https://youtu.be/VY-CY4huDFQ"
+                            target="_blank" rel="noopener noreferrer"
+                            class="video-preview">
+
+                                <img src="https://img.youtube.com/vi/VY-CY4huDFQ/hqdefault.jpg"
+                                    alt="MalBreadTV gaming video preview 2">
+
+                                <span class="video-preview-button">▶ Watch on YouTube</span>
+                            </a>
+
+                            <!-- Gaming Video 3 -->
+                            <a href="https://youtu.be/YxrCq2Wo-gM"
+                            target="_blank" rel="noopener noreferrer"
+                            class="video-preview">
+
+                                <img src="https://img.youtube.com/vi/YxrCq2Wo-gM/hqdefault.jpg"
+                                    alt="MalBreadTV gaming video preview 3">
+
+                                <span class="video-preview-button">▶ Watch on YouTube</span>
+                            </a>
+
+                        </div>
+
+                </details>
+            </div>
+
+
+            
+            <!-- Movie & Cinema Content 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <h3 class="platform-category">Movie & Cinema Content</h3>
+            <div class="row g-4">
+
+                <!-- Letterboxd -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://letterboxd.com/MalBread/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/letterboxd.png"
+                            alt="Letterboxd Logo" aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Letterboxd</h4>
+                            <p>Explore my movie diary, ratings, reviews and everything cinema!</p>
+                            <span>Explore my movie diary →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- MalBread Reaction YouTube -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.youtube.com/@MalBread"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/youtube.png"
+                            alt="YouTube Logo" aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>MalBread Reactions</h4>
+                            <p>Join me for movie and TV reactions, first impressions and entertainment adventures.</p>
+                            <span>Watch my reactions →</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Patreon -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.patreon.com/c/u81936045/posts"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/patreon.png"
+                            alt="Patreon Logo" aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Patreon</h4>
+                            <p>Enjoy ad-free and unedited movie and TV reactions, plus extra content.</p>
+                            <span>Join my Patreon →</span>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+
+            
+            <!-- Reaction Videos Sneak Peek 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <details class="sneak-peek">
+
+                <summary>MalBread Reaction Sneak Peek!</summary>
+
+                <div class="sneak-peek-gallery">
+
+                    <!-- Reaction Video 1 -->
+                    <a href="https://youtu.be/0Y1lsCHgris"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="video-preview">
+
+                        <img src="https://img.youtube.com/vi/0Y1lsCHgris/hqdefault.jpg"
+                            alt="MalBread movie reaction video preview 1">
+
+                        <span class="video-preview-button">▶ Watch on YouTube</span>
+                    </a>
+
+                    <!-- Reaction Video 2 -->
+                    <a href="https://youtu.be/Lt-nkFJOo4I"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="video-preview">
+
+                        <img src="https://img.youtube.com/vi/Lt-nkFJOo4I/hqdefault.jpg"
+                            alt="MalBread movie reaction video preview 2">
+
+                        <span class="video-preview-button">▶ Watch on YouTube</span>
+                    </a>
+
+                    <!-- Reaction Video 3 -->
+                    <a href="https://youtu.be/PcsNpZVnkdA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="video-preview">
+
+                        <img src="https://img.youtube.com/vi/PcsNpZVnkdA/hqdefault.jpg"
+                            alt="MalBread movie reaction video preview 3">
+
+                        <span class="video-preview-button">▶ Watch on YouTube</span>
+                    </a>
+
+                </div>
+
+            </details>
+
+
+            <!-- Social Media Accts🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <h3 class="platform-category">Social Media</h3>
+
+            <div class="row g-4">
+
+                <!-- Threads -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.threads.com/@malbread"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/threads.png"
+                            alt="Threads Logo"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Threads</h4>
+                            <p>Join me for gaming updates, conversations, and community moments!</p>
+                            <span>Follow Me</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Instagram -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.instagram.com/malbread/?hl=en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/instagram.png"
+                            alt="instagram Logo"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Instagram</h4>
+                            <p>Check out my latest posts, behind-the-scenes moments, and updates!</p>
+                            <span>Follow Me</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- X / Twitter -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://x.com/malbread_"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/twitter.png"
+                            alt="X / Twitter Logo"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>X / Twitter</h4>
+                            <p>Follow along for announcements, gaming discussions, and more!</p>
+                            <span>Follow Me</span>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+
+            
+
+            <!-- Instagram Post Sneak Peek 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <details class="sneak-peek">
+
+                <summary>Insta Sneak Peek!</summary>
+
+                <div class="instagram-preview-grid">
+
+                    <!-- Instagram Post 1 -->
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/p/DcgzB8eCQuv/"
+                        data-instgrm-version="14">
+                    </blockquote>
+
+                    <!-- Instagram Post 2 -->
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/p/DU1UuQkiYFA/"
+                        data-instgrm-version="14">
+                    </blockquote>
+
+                    <!-- Instagram Post 3 -->
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/p/DQOFiNyDjs_/"
+                        data-instgrm-version="14">
+                    </blockquote>
+
+                </div>
+
+            </details>
+
+
+            </div>            
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    
+    <!-- Twitch stats and achivements🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->  
+
+    <section id="statistics">
+
+        <div class="container">
+
+            <p class="section-tagline">THE GROWTH BEHIND THE BREAD</p>
+
+            <h2>Twitch Statistics & Achievements</h2>
+
+            <p class="stats-intro">
+                Five years of streaming, countless gaming adventures,
+                and a growing community. Here's a look at the journey
+                so far!
+            </p>
+
+
+            <!-- Statistics Cards -->
+            <div class="row g-4">
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="stat-card">
+                        <h3>4,000+</h3>
+                        <p>Total Followers</p>
+                        <span>Reached 4K in November 2026</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="stat-card">
+                        <h3>86</h3>
+                        <p>Average Viewers</p>
+                        <span>Past 6 months</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="stat-card">
+                        <h3>185</h3>
+                        <p>Peak Viewers</p>
+                        <span>During 2026</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="stat-card">
+                        <h3>19,000+</h3>
+                        <p>Hours Watched</p>
+                        <span>During 2026</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="stat-card">
+                        <h3>+550</h3>
+                        <p>New Followers</p>
+                        <span>Past 6 months</span>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="stat-card">
+                        <h3>~600</h3>
+                        <p>Hours Streamed</p>
+                        <span>During 2026</span>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Streaming Journey -->
+            <div class="milestones-container">
+
+                <h3>My Streaming Journey</h3>
+
+                <div class="milestone">
+                    <span class="milestone-date">April 2, 2021</span>
+                    <h4>The Beginning</h4>
+                    <p>Started my Twitch streaming journey!</p>
+                </div>
+
+                <div class="milestone">
+                    <span class="milestone-date">May 8, 2021</span>
+                    <h4>Twitch Affiliate</h4>
+                    <p>Reached Twitch Affiliate status.</p>
+                </div>
+
+                <div class="milestone">
+                    <span class="milestone-date">July 4, 2021</span>
+                    <h4>100 Followers</h4>
+                    <p>Reached my first 100 followers.</p>
+                </div>
+
+                <div class="milestone">
+                    <span class="milestone-date">First Streamaversary May 2022</span>
+                    <h4>1.5K Followers</h4>
+                    <p>Celebrated my first year of streaming with 1,500 followers!</p>
+                </div>
+
+                <div class="milestone">
+                    <span class="milestone-date">June 2026</span>
+                    <h4>The Partner Push Begins</h4>
+                    <p>Started actively working toward Twitch Partner.</p>
+                </div>
+
+                <div class="milestone">
+                    <span class="milestone-date">November 2026</span>
+                    <h4>4K Followers</h4>
+                    <p>Reached the 4,000 follower milestone!</p>
+                </div>
+
+            </div>
+
+
+            <!-- Community Activities -->
+            <div class="community-container">
+
+                <h3>More Than Just Streaming</h3>
+
+                <p>
+                    Building a welcoming community is one of my
+                    favourite parts of being a streamer. Beyond
+                    livestreams, I organize activities that bring
+                    everyone together.
+                </p>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="community-card">
+                            <h4>Community Game Nights</h4>
+                            <p>Playing games and sharing memorable moments with viewers.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="community-card">
+                            <h4>Discord Movie Nights</h4>
+                            <p>Bringing the community together for movie nights.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="community-card">
+                            <h4>Community Giveaways</h4>
+                            <p>Hosting giveaways to celebrate and thank my community.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3">
+                        <div class="community-card">
+                            <h4>Friendsgiving 2026</h4>
+                            <p>A special community night celebrating together in November.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+<!-- OLD GAME POSTER SECTION - kept for reference
+             
+            <div class="games-container">
+
+                <h3>Games & Content I Love</h3>
+
+                <p>
+                    From competitive horror games to classic adventures
+                    and casual community streams, variety is at the
+                    heart of my channel.
+                </p>
+
+                <div class="game-tags">
+                    <span>Marbles on Stream</span>
+                    <span>Dead by Daylight</span>
+                    <span>Just Chatting</span>
+                    <span>The Legend of Zelda: Ocarina of Time</span>
+                </div>
+
+            </div>
+END OF OLD GAME POSTER SECTION -->
+
+<!-- START of NEW game poster section -->
+
+
+<!-- My Top 4 Trending Games on Twitch 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+<div class="games-container">
+    <h3>My Top 4 Trending Categories on Twitch</h3>
+    <p>Some of the games and categories that have been part of my Twitch journey!</p>
+
+    <div class="row g-4 poster-grid poster-grid-top">
+
+        <div class="col-6 col-lg-3">
+            <div class="game-card">
+                <img src="images/games/marbles-on-stream.png"
+                     alt="Cover artwork for Marbles on Stream"
+                     class="game-poster">
+                <div class="game-overlay">
+                    <a href="https://store.steampowered.com/search/?term=Marbles+on+Stream"
+                       target="_blank" rel="noopener noreferrer"
+                       class="game-link">Steam Game Page</a>
+                </div>
+                <h4>Marbles on Stream</h4>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="game-card">
+                <img src="images/games/dead-by-daylight.png"
+                     alt="Cover artwork for Dead by Daylight"
+                     class="game-poster">
+                <div class="game-overlay">
+                    <a href="https://store.steampowered.com/search/?term=Dead+by+Daylight"
+                       target="_blank" rel="noopener noreferrer"
+                       class="game-link">Steam Game Page</a>
+                    <a href="https://www.youtube.com/playlist?list=PLUBvYpcthiSR9AI5OiOR4W-GwnG_AMgGq"
+                       target="_blank" rel="noopener noreferrer"
+                       class="game-link">Watch My First Playthrough</a>
+                </div>
+                <h4>Dead by Daylight</h4>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="game-card">
+                <img src="images/games/ocarina-of-time.png"
+                     alt="Cover artwork for The Legend of Zelda: Ocarina of Time remake"
+                     class="game-poster">
+                <div class="game-overlay">
+                    <a href="https://www.nintendo.com/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="game-link">Nintendo Website</a>
+                    <a href="https://youtube.com/playlist?list=PLdp_tHtYFfSk&si=PiWXDFqEFGK0Xoxk"
+                       target="_blank" rel="noopener noreferrer"
+                       class="game-link">Watch My First Playthrough</a>
+                </div>
+                <h4>The Legend of Zelda: Ocarina of Time</h4>
+            </div>
+        </div>
+
+        <div class="col-6 col-lg-3">
+            <div class="game-card">
+                <img src="images/games/just-chatting.png"
+                     alt="Artwork representing the Just Chatting Twitch category"
+                     class="game-poster">
+                <div class="game-overlay">
+                    <a href="https://www.twitch.tv/directory/category/just-chatting"
+                       target="_blank" rel="noopener noreferrer"
+                       class="game-link">Twitch Category</a>
+                </div>
+                <h4>Just Chatting</h4>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- Types of Games I Love to Play section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+<div class="games-container">
+    <h3>The Type of Games I Love to Play</h3>
+    <p>From indie adventures to horror, emotional stories, and challenging action games, I enjoy exploring different worlds and experiences.</p>
+
+    <div class="poster-stage expandable-poster-stage">
+        <div class="poster-window">
+            <div class="row g-4 poster-grid">
+
+                
+                <!-- Action and Soulslike Games -->
+                 <div class="game-genre">
+                    <h5>Action & Soulslike Games</h5>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/elden-ring.png" alt="Cover artwork for Elden Ring" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Elden+Ring" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLUBvYpcthiST2tDdiRtMMCwUpXPrbdC96&si=D8gZ03qqAV2Af1Rr" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Elden Ring</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/clair-obscur-expedition-33.png" alt="Cover artwork for Clair Obscur: Expedition 33" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Clair+Obscur+Expedition+33" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://www.youtube.com/playlist?list=PLUBvYpcthiSS_h9oSKxm4Edx52l3tEAdD" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Clair Obscur: Expedition 33</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/beast-of-reincarnation.png" alt="Cover artwork for Beast of Reincarnation" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Beast+of+Reincarnation" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLHHDtiaT1O5s&si=HMy45-HNwEHlOfEl" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Beast of Reincarnation</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/bloodborne.png" alt="Cover artwork for Bloodborne" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Bloodborne" target="_blank" rel="noopener noreferrer" class="game-link">Game Information</a>
+                            <a href="https://www.youtube.com/playlist?list=PLW0HdWex_928" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Bloodborne</h4>
+                    </div>
+                </div>
+                
+                
+                <!-- Indie Games -->
+                <div class="game-genre">
+                    <h5>Indie Games</h5>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/undertale.png" alt="Cover artwork for Undertale" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Undertale" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLC2iHzTsJVZ4D36QVpGkFj4rZO6pw73WN&si=iEK0zcF224aAVL6x" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Undertale</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/five-nights-at-freddys.png" alt="Cover artwork for Five Nights at Freddy's" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/app/319510/Five_Nights_at_Freddys/" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtu.be/JdwxCjD9-Cw" target="_blank" rel="noopener noreferrer" class="game-link">Watch My Playthrough</a>
+                        </div>
+                        <h4>Five Nights at Freddy's</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/mouthwashing.png" alt="Cover artwork for Mouthwashing" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Mouthwashing" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtu.be/U1uTdNTG5kE?si=JnlHuNvpseozFR4I" target="_blank" rel="noopener noreferrer" class="game-link">Watch My Playthrough</a>
+                        </div>
+                        <h4>Mouthwashing</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/tiny-bookshop.png" alt="Cover artwork for Tiny Bookshop" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Tiny+Bookshop" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtu.be/aVQw3IFhDLY?si=qoAi2NNknh40yBvO" target="_blank" rel="noopener noreferrer" class="game-link">Watch My Playthrough</a>
+                        </div>
+                        <h4>Tiny Bookshop</h4>
+                    </div>
+                </div>
+
+                <!-- Horror Games -->
+                <div class="game-genre">
+                    <h5>Horror Games</h5>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/reanimal.png" alt="Cover artwork for REANIMAL" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=REANIMAL" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLLTNhNxqBr8E&si=_rjYa6rCYBOgVt7h" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>REANIMAL</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/silent-hill-f.png" alt="Cover artwork for Silent Hill f" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Silent+Hill+f" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLUBvYpcthiSRNjnoAzklzXVDqzvBsK6Lq&si=izP-E3Dz-hvLTk5H" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Silent Hill f</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/the-conjuring-unspoken.png" alt="Cover artwork for The Conjuring: Unspoken" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=The+Conjuring+Unspoken" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtu.be/GjqKAxLWpa8" target="_blank" rel="noopener noreferrer" class="game-link">Watch My Playthrough</a>
+                        </div>
+                        <h4>The Conjuring: Unspoken</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/little-nightmares-3.png" alt="Cover artwork for Little Nightmares 3" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Little+Nightmares+III" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtu.be/ntHw1M-lzak" target="_blank" rel="noopener noreferrer" class="game-link">Watch My Playthrough</a>
+                        </div>
+                        <h4>Little Nightmares 3</h4>
+                    </div>
+                </div>
+
+                <!-- Story and Choice-Based Games -->
+                <div class="game-genre">
+                    <h5>Story & Choice-Based Games</h5>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/until-dawn.png" alt="Cover artwork for Until Dawn" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Until+Dawn" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLUBvYpcthiSRHV5ZQFa7jAx784ET3dRn9&si=_iZFCQr8j5U1oXd2" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Until Dawn</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/detroit-become-human.png" alt="Cover artwork for Detroit: Become Human" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Detroit+Become+Human" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLC2iHzTsJVZ683ZopTlMUj9YOS6hxtKZ6&si=RoUdC0t_6TiBJpVt" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Detroit: Become Human</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/directive-8020.png" alt="Cover artwork for Directive 8020" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Directive+8020" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLUBvYpcthiSSCSLsLZ-JgwA6W4ZGD_Y8S&si=W2XG9jyDI9sBrBJd" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Directive 8020</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/the-quarry.png" alt="Cover artwork for The Quarry" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=The+Quarry" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLA1e80yIWQ9w&si=8m49PEiCZleJOHUh" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>The Quarry</h4>
+                    </div>
+                </div>                
+
+            </div>
+        </div>
+
+        <div class="poster-fade"></div>
+        <div class="poster-divider"></div>
+        <button class="poster-toggle" type="button"
+                aria-expanded="false">
+            Show me more!
+        </button>
+        
+    </div>
+</div>
+
+
+<!-- What's Next in the Bakery section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+<div class="games-container">
+    <h3>What's Next in the Bakery?</h3>
+    <p>Here are some of the games I hope to explore in the coming months. Which one should I play first?</p>
+
+    <div class="poster-stage expandable-poster-stage">
+        <div class="poster-window">
+            <div class="row g-4 poster-grid">
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/final-fantasy-vii-remake.png" alt="Cover artwork for Final Fantasy VII Remake" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/app/1462040/FINAL_FANTASY_VII_REMAKE_INTERGRADE/" 
+                            target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                        </div>
+                        <h4>Final Fantasy VII Remake</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/fable.png" alt="Cover artwork for Fable" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/app/2769570/Fable/" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                        </div>
+                        <h4>Fable</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/kirby-world-beyond.png" alt="Artwork for Kirby and the World Beyond" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://www.nintendo.com/" target="_blank" rel="noopener noreferrer" class="game-link">Nintendo Website</a>
+                        </div>
+                        <h4>Kirby and the World Beyond</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/tides-of-annihilation.png" alt="Cover artwork for Tides of Annihilation" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Tides+of+Annihilation" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                        </div>
+                        <h4>Tides of Annihilation</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/lies-of-p.png" alt="Cover artwork for Lies of P" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Lies+of+P" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                        </div>
+                        <h4>Lies of P</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/stellar-blade.png" alt="Cover artwork for Stellar Blade" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Stellar+Blade" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                        </div>
+                        <h4>Stellar Blade</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/the-duskbloods.png" alt="Artwork for The Duskbloods" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://www.nintendo.com/" target="_blank" rel="noopener noreferrer" class="game-link">Nintendo Website</a>
+                        </div>
+                        <h4>The Duskbloods</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/grave-seasons.png" alt="Artwork for Grave Seasons" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/app/3255110/Grave_Seasons/" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                        </div>
+                        <h4>Grave Seasons</h4>
+                    </div>
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <div class="poster-fade"></div>
+        <div class="poster-divider"></div>
+        <button class="poster-toggle" type="button"
+                aria-expanded="false">
+            Show me more!
+        </button>
+    </div>
+</div>
+
+<!-- end of NEW game poster section - ->
+
+
+            <!-- Personal Achievement -->
+            <div class="streaming-highlight">
+
+                <h3>600 Hours, 2 YouTube Channels & 1 Master's Degree</h3>
+
+                <p>
+                    In 2026, I streamed almost 600 hours while pursuing
+                    my Master's degree full-time and managing two
+                    separate YouTube channels. Streaming is more than
+                    a hobby: it's a commitment to creating content
+                    and growing my community.
+                </p>
+
+            </div>
+
+        </div>
+
+        
+    </section>
+
+
+    
+
+    <!-- Brand Partnerships & Collaborations Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+    <section id="partnerships">
+
+        <div class="partnership-container">
+
+            <p class="section-tagline">LET'S CREATE SOMETHING SWEET TOGETHER!</p>
+
+            <h2>Brand Partnerships & Collaborations</h2>
+
+            <p class="partnership-intro">
+                I'm always excited to connect with brands, game developers,
+                and fellow creators who share an interest in gaming,
+                entertainment, and building welcoming online communities.
+                I'm open to exploring sponsorships, promotional campaigns,
+                and creative collaborations that feel like a natural fit
+                for my content and audience.
+            </p>
+
+
+            <!-- What I Bring to the Table 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <div class="partnership-stats">
+
+                /* Responsive Collaboration Grid:
+                Displays three columns on larger screens
+                and stacks the cards vertically on mobile devices. */
+
+                <div class="row g-4">
+
+                    <div class="col-6 col-lg-3">
+                        <div class="partnership-stat-card">
+                            <h3>4,000+</h3>
+                            <p>Twitch Followers</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="partnership-stat-card">
+                            <h3>86</h3>
+                            <p>Average Viewers</p>
+                            <span>Past 6 months</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="partnership-stat-card">
+                            <h3>5+</h3>
+                            <p>Years of Streaming</p>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-lg-3">
+                        <div class="partnership-stat-card">
+                            <h3>2</h3>
+                            <p>YouTube Channels</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        <!-- Let's Collaborate Grid 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+        <div class="collaboration-grid">
+
+            <!-- First Row -->
+            <div class="collaboration-card">
+                <h4>Sponsored Livestreams</h4>
+                <p>Feature your game, product, or service during a livestream with the MalBread community.</p>
+            </div>
+
+            <div class="collaboration-card">
+                <h4>Game Showcases</h4>
+                <p>Showcase your game through gameplay, first impressions, and dedicated streams.</p>
+            </div>
+
+            <div class="collaboration-image">
+                <img src="images/loaf.png"
+                    alt="Hand-drawn loaf of bread illustration">
+            </div>
+
+            <!-- Second Row -->
+            <div class="collaboration-card">
+                <h4>YouTube Promotions</h4>
+                <p>Introduce your game, product, or service through gaming videos and dedicated content.</p>
+            </div>
+
+            <div class="collaboration-image">
+                <img src="images/croissant.png"
+                    alt="Hand-drawn croissant illustration">
+            </div>
+
+            <div class="collaboration-card">
+                <h4>Product Features</h4>
+                <p>Highlight products and services that naturally fit my content and audience.</p>
+            </div>
+
+            <!-- Third Row -->
+            <div class="collaboration-image">
+                <img src="images/cinnamaroll.png"
+                    alt="Hand-drawn cinnamon roll illustration">
+            </div>
+
+            <div class="collaboration-card">
+                <h4>Community Giveaways</h4>
+                <p>Bring the community together through exciting giveaways and promotional events.</p>
+            </div>
+
+            <div class="collaboration-card">
+                <h4>Creative Collaborations</h4>
+                <p>Explore fun and original projects with brands, developers, and fellow creators.</p>
+            </div>
+
+        </div>
+
+
+
+
+            <!-- Collaboration Opportunities THSI IS TEH OLD BORING VERSION! -->
+            <!-- <div class="collaboration-container">
+
+                <h3>Let's Collaborate!</h3>
+
+                <p>
+                    From gaming promotions to creative campaigns,
+                    here are some of the ways we could work together.
+                </p>
+
+                <div class="row g-4">
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="collaboration-card">
+                            <div class="collaboration-icon" aria-hidden="true">🎮</div>
+                            <h4>Sponsored Livestreams</h4>
+                            <p>
+                                Showcase games, products, or services
+                                through interactive Twitch livestreams
+                                and community engagement.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="collaboration-card">
+                            <div class="collaboration-icon" aria-hidden="true">🕹️</div>
+                            <h4>Game Showcases</h4>
+                            <p>
+                                Introduce new games through first impressions,
+                                gameplay sessions, and playthroughs.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="collaboration-card">
+                            <div class="collaboration-icon" aria-hidden="true">📹</div>
+                            <h4>YouTube Promotions</h4>
+                            <p>
+                                Feature products, games, or services
+                                through dedicated videos and sponsored
+                                integrations.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="collaboration-card">
+                            <div class="collaboration-icon" aria-hidden="true">📦</div>
+                            <h4>Product Features</h4>
+                            <p>
+                                Introduce products and services to my
+                                audience through demonstrations,
+                                features, and reviews.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="collaboration-card">
+                            <div class="collaboration-icon" aria-hidden="true">🎁</div>
+                            <h4>Community Giveaways</h4>
+                            <p>
+                                Organize exciting giveaways that bring
+                                the community together while introducing
+                                them to new products or games.
+                            </p>
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-4">
+                        <article class="collaboration-card">
+                            <div class="collaboration-icon" aria-hidden="true">🤝</div>
+                            <h4>Creative Collaborations</h4>
+                            <p>
+                                Work with brands and fellow creators
+                                on engaging campaigns, events,
+                                and unique content ideas.
+                            </p>
+                        </article>
+                    </div>
+
+                </div>
+
+            </div> -->
+
+
+            <!-- Partnership Contact Call to Action 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <div class="partnership-contact">
+
+                <h3>Let's Work Together!</h3>
+
+                <p>
+                    Have a project, product, or game you'd like me to feature?
+                    I'd love to hear from you!
+                </p>
+
+                <a href="#contact" class="partnership-button">
+                    Let's Talk Business!
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <!-- Frequently Asked Questions Section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+    <section id="faq">
+
+        <div class="faq-container">
+
+            <p class="section-tagline">GOT QUESTIONS? I'VE GOT ANSWERS!</p>
+
+            <h2>Frequently Asked Questions</h2>
+
+            <p class="faq-intro">
+                Curious about the person behind the bread?
+                Here are a few things you might want to know!
+            </p>
+
+
+            <!-- Getting to Know MalBread 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <h3 class="faq-category">Getting to Know MalBread</h3>
+
+            <div class="accordion" id="faqAboutAccordion">
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingUsername">
+                        <button class="accordion-button" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseUsername"
+                                aria-expanded="true"
+                                aria-controls="collapseUsername">
+                            What is the meaning behind your username?
+                        </button>
+                    </h4>
+
+                    <div id="collapseUsername"
+                        class="accordion-collapse collapse show"
+                        aria-labelledby="headingUsername"
+                        data-bs-parent="#faqAboutAccordion">
+
+                        <div class="accordion-body">
+                            Lemme explain it in 3 lil steps!
+
+                            <ol>
+                                <li><strong>Mal</strong> is part of my real name.</li>
+                                <li>The French expression <em>"J'ai mal!"</em> means "I'm in pain!"</li>
+                                <li>And the word <em>pain</em> in French means "bread"!</li>
+                            </ol>
+
+                            Put them together, and you get <strong>MalBread!</strong> 🍞
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingOrigin">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseOrigin"
+                                aria-expanded="false"
+                                aria-controls="collapseOrigin">
+                            Where are you from?
+                        </button>
+                    </h4>
+
+                    <div id="collapseOrigin"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingOrigin"
+                        data-bs-parent="#faqAboutAccordion">
+
+                        <div class="accordion-body">
+                            I was born and raised in Canada!
+                            My parents are originally from
+                            <a href="https://www.google.com/maps?q=Bangladesh"
+                            target="_blank"
+                            rel="noopener noreferrer">Bangladesh</a>,
+                            so I grew up with a connection to more than one culture.
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingAccent">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseAccent"
+                                aria-expanded="false"
+                                aria-controls="collapseAccent">
+                            Why do you have an accent?
+                        </button>
+                    </h4>
+
+                    <div id="collapseAccent"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingAccent"
+                        data-bs-parent="#faqAboutAccordion">
+
+                        <div class="accordion-body">
+                            I switch between languages throughout my day!
+                            I speak French at work and school, and my mother
+                            tongue at home. English is mainly the language
+                            I use when streaming, so sometimes all those
+                            languages get mixed together!
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingHobbies">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseHobbies"
+                                aria-expanded="false"
+                                aria-controls="collapseHobbies">
+                            What are your hobbies?
+                        </button>
+                    </h4>
+
+                    <div id="collapseHobbies"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingHobbies"
+                        data-bs-parent="#faqAboutAccordion">
+
+                        <div class="accordion-body">
+                            I'm a big fan of books, manga, cinema, and anime!
+
+                            I challenge myself to read at least
+                            <strong>52 books every year</strong> and watch
+                            <strong>100 movies annually</strong>.
+
+                            I also love anime, and I aim to complete
+                            <strong>50 anime series each year</strong>,
+                            excluding ongoing shows like One Piece.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Content & Gaming 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <h3 class="faq-category">Content & Gaming</h3>
+
+            <div class="accordion" id="faqContentAccordion">
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingGames">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseGames"
+                                aria-expanded="false"
+                                aria-controls="collapseGames">
+                            What types of games do you play?
+                        </button>
+                    </h4>
+
+                    <div id="collapseGames"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingGames"
+                        data-bs-parent="#faqContentAccordion">
+
+                        <div class="accordion-body">
+                            I play a little bit of everything! My favourite
+                            genres include horror, story-driven games,
+                            Soulsborne, action, and music rhythm games.
+
+                            Want to see more of my gaming library?
+                            Check out my
+                            <a href="https://backloggd.com/u/MalBread/"
+                            target="_blank" rel="noopener noreferrer"
+                            target="_blank"
+                            rel="noopener noreferrer">Backloggd profile</a>!
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingStreams">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseStreams"
+                                aria-expanded="false"
+                                aria-controls="collapseStreams">
+                            Where can I watch your livestreams?
+                        </button>
+                    </h4>
+
+                    <div id="collapseStreams"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingStreams"
+                        data-bs-parent="#faqContentAccordion">
+
+                        <div class="accordion-body">
+                            <strong>Twitch</strong> is my main livestreaming
+                            platform! You can catch me live and hang out
+                            with the community there.
+
+                            YouTube, Kick, and TikTok livestreams are
+                            coming soon, so stay tuned!
+
+                            <p>
+                                <a href="https://www.twitch.tv/malbread"
+                                target="_blank" rel="noopener noreferrer"
+                                target="_blank"
+                                rel="noopener noreferrer">Watch me on Twitch!</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingYoutube">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseYoutube"
+                                aria-expanded="false"
+                                aria-controls="collapseYoutube">
+                            Do you upload your livestreams to YouTube?
+                        </button>
+                    </h4>
+
+                    <div id="collapseYoutube"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingYoutube"
+                        data-bs-parent="#faqContentAccordion">
+
+                        <div class="accordion-body">
+                            I DO! You can find my first playthroughs
+                            on my gaming YouTube channel
+                            <a href="https://www.youtube.com/@MalBreadTV"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visit my MalBreadTV channel!
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingReactions">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseReactions"
+                                aria-expanded="false"
+                                aria-controls="collapseReactions">
+                            Where can I find your movie reactions?
+                        </button>
+                    </h4>
+
+                    <div id="collapseReactions"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingReactions"
+                        data-bs-parent="#faqContentAccordion">
+
+                        <div class="accordion-body">
+                            Head over to my movie reaction YouTube channel,
+                            <a href="https://www.youtube.com/@MalBread"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                                MalBread
+                            </a>
+
+                            <p>
+                            For ad-free and unedited reactions,
+                            you can also check out my Patreon.    
+                            </p>
+                            
+                            <p>
+                                <a href="https://www.patreon.com/membership"
+                                target="_blank"rel="noopener noreferrer">Visit my Patreon!</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingRequests">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseRequests"
+                                aria-expanded="false"
+                                aria-controls="collapseRequests">
+                            Where can I request movie and show reactions?
+                        </button>
+                    </h4>
+
+                    <div id="collapseRequests"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingRequests"
+                        data-bs-parent="#faqContentAccordion">
+
+                        <div class="accordion-body">
+                            You can submit your movie and show reaction
+                            requests through my Patreon membership page!
+
+                            <p>
+                                <a href="https://www.patreon.com/membership"
+                                target="_blank"
+                                rel="noopener noreferrer">Request a reaction on Patreon!</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- Community & Collaborations 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <h3 class="faq-category">Community & Collaborations</h3>
+
+            <div class="accordion" id="faqCommunityAccordion">
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingCommunity">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseCommunity"
+                                aria-expanded="false"
+                                aria-controls="collapseCommunity">
+                            How can I join the MalBread community?
+                        </button>
+                    </h4>
+
+                    <div id="collapseCommunity"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingCommunity"
+                        data-bs-parent="#faqCommunityAccordion">
+
+                        <div class="accordion-body">
+                            Come hang out during my Twitch streams!
+                            You can chat with me live and join the fun
+                            with the rest of the community.
+
+                            You can also join our Community Discord server
+                            to stay connected even when I'm offline!
+
+                            <p>
+                                <a href="https://discord.gg/NxrDTvcrms"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                    Join the MalBread Discord!
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingViewers">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseViewers"
+                                aria-expanded="false"
+                                aria-controls="collapseViewers">
+                            Do you play games with viewers?
+                        </button>
+                    </h4>
+
+                    <div id="collapseViewers"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingViewers"
+                        data-bs-parent="#faqCommunityAccordion">
+
+                        <div class="accordion-body">
+                            YES!!! Every Sunday, we host
+                            <strong>Community Game Nights</strong>,
+                            where viewers can play with me and my mods!
+
+                            Some of the games we play include Jackbox,
+                            Among Us, Marbles on Stream, Fall Guys,
+                            and many more. Everyone is welcome!
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingGiveaways">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseGiveaways"
+                                aria-expanded="false"
+                                aria-controls="collapseGiveaways">
+                            How can I participate in giveaways?
+                        </button>
+                    </h4>
+
+                    <div id="collapseGiveaways"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingGiveaways"
+                        data-bs-parent="#faqCommunityAccordion">
+
+                        <div class="accordion-body">
+                            Watch my Twitch streams, collect channel points,
+                            and use your points to enter giveaways for FREE!
+
+                            Keep an eye on my streams and announcements
+                            so you don't miss the next giveaway!
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingCollabs">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapseCollabs"
+                                aria-expanded="false"
+                                aria-controls="collapseCollabs">
+                            Do you do Streaming Collaborations?
+                        </button>
+                    </h4>
+
+                    <div id="collapseCollabs"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingCollabs"
+                        data-bs-parent="#faqCommunityAccordion">
+
+                        <div class="accordion-body">
+                            Yes and no. It's not you, it's me!
+                            University keeps me pretty busy, so I don't
+                            always have time for collaborations.
+
+                            However, if I have an idea for a collab or
+                            think we'd be a great fit, I'll reach out!
+
+                            Feel free to contact me through Discord
+                            or the <a href="#contact">Contact section</a>
+                            of this website.
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="accordion-item">
+                    <h4 class="accordion-header" id="headingPartnerships">
+                        <button class="accordion-button collapsed" type="button"
+                                data-bs-toggle="collapse"
+                                data-bs-target="#collapsePartnerships"
+                                aria-expanded="false"
+                                aria-controls="collapsePartnerships">
+                            Are you open to brand partnerships?
+                        </button>
+                    </h4>
+
+                    <div id="collapsePartnerships"
+                        class="accordion-collapse collapse"
+                        aria-labelledby="headingPartnerships"
+                        data-bs-parent="#faqCommunityAccordion">
+
+                        <div class="accordion-body">
+                            Absolutely! I'm open to exploring sponsorships,
+                            game promotions, and creative collaborations
+                            that are a good fit for my content and community.
+
+                            <p>
+                                <a href="#partnerships">
+                                    Learn more about partnerships!
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <!-- Contact Me section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+    <section id="contact" class="bakery-pattern">
+
+        <div class="contact-container">
+            
+            <h2>Get in Touch!</h2>
+
+            <p class="contact-intro">
+                Whether you have a question, want to connect,
+                or are interested in a potential collaboration,
+                I'd love to hear from you!
+            </p>
+
+            <!-- Email Contact -->
+            <div class="contact-card">
+
+                <h3>Drop Me a Message!</h3>
+
+                <p>
+                    For general inquiries, questions, or business
+                    opportunities, feel free to send me an email.
+                </p>
+
+                <a href="mailto:malbread02@gmail.com"
+                class="contact-email">
+                    Email Me
+                </a>
+
+                <p class="contact-address">
+                    malbread02@gmail.com
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <h2>🍞 MalBread 🍞</h2>
+
+            <p class="footer-tagline">
+                SERVING FRESH CONTENT & WARM VIBES STRAIGHT FROM THE BAKERY!
+            </p>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About Me</a>
+                <a href="#content">Content</a>
+                <a href="#statistics">Statistics</a>
+                <a href="#partnerships">Partnerships</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer-divider"></div>
+
+            <p class="footer-copyright">
+                © 2026 MalBread. All rights reserved.
+            </p>
+
+            <p class="footer-credits">
+                Artwork illustrated by MalBread. Website designed and coded by MalBread.
+            </p>
+
+            <p class="footer-message">
+                Baked with ❤️ and a little bit of gaming!
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Floating Back to Top Button 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+    <a href="#home" class="back-to-top" aria-label="Back to top">
+        <img src="images/small-icon-back-to-top.png"
+            alt="Back to top icon"
+            class="back-to-top-icon">
+    </a>
+
+
+
+    
+<!-- Interactive Globe Library -->
+<script src="https://cdn.jsdelivr.net/npm/globe.gl"></script>
+
+<!-- Your JavaScript -->
+<script src="script.js"></script>
+
+<!-- Bootstrap JavaScript Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Instagram Embed Script -->
+<script async src="https://www.instagram.com/embed.js"></script>
+
+</body>
+</html>

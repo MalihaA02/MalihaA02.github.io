@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+  <title id="title">MalBread pastel illustrated Earth texture</title>
+  <desc id="desc">A simplified flat world map with rose-pink oceans, cream continents, and caramel outlines.</desc>
+  <rect width="1000" height="500" fill="#D86489"/>
+  <!-- Subtle latitude and longitude guides -->
+  <g fill="none" stroke="#F8D7AF" stroke-width="2" opacity="0.28">
+    <path d="M0 125 Q500 165 1000 125 M0 250 Q500 250 1000 250 M0 375 Q500 335 1000 375"/>
+    <path d="M250 0 Q350 250 250 500 M500 0 Q500 250 500 500 M750 0 Q650 250 750 500"/>
+  </g>
+  <!-- North America -->
+  <path d="M72 83 L111 58 154 64 180 85 216 82 245 104 274 108 289 132 274 153 249 157 239 180 216 190 205 218 181 228 169 255 145 260 132 242 112 235 102 211 81 197 70 171 49 153 56 126 42 109 Z
+           M213 232 L230 244 241 267 229 286 212 274 199 251 Z
+           M270 111 L296 119 310 137 300 153 281 148 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Greenland -->
+  <path d="M286 35 L326 24 359 43 351 78 329 104 300 93 280 67 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- South America -->
+  <path d="M253 274 L281 270 304 285 315 310 307 337 319 358 306 388 294 419 276 455 260 441 255 410 241 382 239 351 226 327 231 298 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Europe and Asia -->
+  <path d="M440 103 L466 86 496 91 515 78 545 83 561 70 596 76 619 61 652 68 678 55 711 67 744 58 778 73 813 67 849 87 883 91 914 112 944 119 957 144 935 162 907 159 889 178 860 173 838 189 811 182 790 205 762 198 741 216 714 208 690 224 663 211 642 226 613 211 588 224 562 207 539 219 515 202 489 209 472 190 451 190 435 169 413 159 414 132 Z
+           M456 190 L478 194 492 212 483 230 461 221 446 205 Z
+           M526 221 L548 220 560 237 548 251 528 244 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Africa -->
+  <path d="M455 218 L487 209 519 222 542 247 537 279 521 303 514 335 494 369 477 391 461 370 452 341 433 319 425 287 432 257 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Arabian Peninsula and India -->
+  <path d="M548 250 L579 245 598 260 590 285 570 297 550 282 Z
+           M612 244 L634 254 646 280 635 309 619 292 607 267 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Southeast Asia and islands -->
+  <path d="M670 238 L697 233 716 248 707 266 684 267 Z
+           M718 278 L746 272 762 286 753 302 729 300 Z
+           M780 289 L808 285 821 299 807 312 783 307 Z
+           M842 280 L865 273 884 286 873 301 849 299 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Japan -->
+  <path d="M882 203 L892 214 887 231 876 226 Z M897 239 L907 249 900 264 890 253 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Australia -->
+  <path d="M782 350 L817 337 853 346 874 369 864 398 835 413 802 405 780 382 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Madagascar -->
+  <path d="M536 359 L546 374 540 400 530 389 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Antarctica -->
+  <path d="M0 464 Q110 442 220 461 T440 459 T660 462 T880 456 L1000 464 1000 500 0 500 Z" fill="#F8D7AF" stroke="#A75F3C" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Small decorative bakery-inspired sparkles -->
+  <g fill="#35242C" opacity="0.5">
+    <path d="M385 74 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+    <path d="M950 330 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+    <circle cx="374" cy="300" r="4"/><circle cx="924" cy="54" r="4"/>
+  </g>
+</svg>
