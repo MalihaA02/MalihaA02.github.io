@@ -366,6 +366,8 @@ header {
     padding: 5px 10px 90px;
     text-align: center;
     overflow: hidden;
+
+    scroll-margin-top: 100px;
 }
 
 /* About Me Heading */
@@ -373,6 +375,8 @@ header {
     position: relative;
     z-index: 2;
     margin-bottom: 35px;
+
+    scroll-margin-top: 100px;
 }
 
 #about h2 {
@@ -417,7 +421,7 @@ header {
     max-width: none;
     height: auto;
 
-    top: 48%;
+    top: 30%;
     left: 50%;
     transform: translate(-50%, -50%);
 
@@ -2184,4 +2188,39 @@ header {
         grid-template-columns: 1fr;
         max-width: 540px;
     }
+}
+
+
+/* TOASTY Mascot 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.toasty-intro {
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 2px dashed #D86489;
+    text-align: center;
+}
+
+.toasty-intro p {
+    color: #35242C;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 20px;
+}
+
+.toasty-intro strong {
+    color: #CD3161;
+    font-size: 20px;
+}
+
+.toasty-image {
+    width: 300px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 15px auto 0;
+    transition: transform 0.3s ease;
+}
+
+.toasty-image:hover {
+    transform: translateY(-6px) rotate(5deg);
 }
