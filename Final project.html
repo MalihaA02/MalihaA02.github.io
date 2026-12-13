@@ -271,6 +271,14 @@
 
 
 
+<!-- Design Choice:
+     I used the Bootstrap Grid System to organize the social media
+     cards into responsive columns. This allows the layout to adjust
+     automatically to different screen sizes, making the website
+     easier to navigate on desktops, tablets, and mobile devices.
+-->
+
+
     <!-- Content & Social Media Section -->
     <section id="content">
 
@@ -368,28 +376,6 @@
             <h3 class="platform-category">Gaming Content</h3>
 
             <div class="row g-4">
-
-                <!-- MalBreadTV -->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <a href="https://www.youtube.com/@MalBreadTV"
-                    target="_blank" rel="noopener noreferrer"
-                    class="social-card">
-
-                        <img src="images/logos/youtube.png"
-                            alt=""
-                            aria-hidden="true"
-                            class="social-logo-bg">
-
-                        <div class="social-card-content">
-                            <h4>MalBreadTV</h4>
-                            <p>Watch gaming videos, first playthroughs and edited adventures.</p>
-                            <span>Watch my videos →</span>
-                        </div>
-
-                    </a>
-                </div>
-
-
                 <!-- Backloggd -->
                 <div class="col-12 col-sm-6 col-lg-4">
                     <a href="https://backloggd.com/u/MalBread/"
@@ -408,6 +394,29 @@
                         </div>
 
                     </a>
+                </div>
+
+
+                <!-- Gaming - MalBreadTV -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.youtube.com/@MalBreadTV"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/youtube.png"
+                            alt=""
+                            aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Gaming - MalBreadTV</h4>
+                            <p>Watch gaming videos, first playthroughs and edited adventures.</p>
+                            <span>Watch my videos →</span>
+                        </div>
+
+                    </a>
+
+                    
                 </div>
 
 
@@ -431,98 +440,55 @@
                     </a>
                 </div>
 
+
+                <!-- Gaming Videos Sneak Peek 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+                <details class="sneak-peek">
+                    <summary>MalBreadTV Gaming Sneak Peek!</summary>                   
+                        <div class="sneak-peek-gallery">
+
+                            <!-- Gaming Video 1 -->
+                            <a href="https://youtu.be/IfifA7d-gcc"
+                            target="_blank" rel="noopener noreferrer"
+                            class="video-preview">
+
+                                <img src="https://img.youtube.com/vi/IfifA7d-gcc/hqdefault.jpg"
+                                    alt="MalBreadTV gaming video preview 1">
+
+                                <span class="video-preview-button">▶ Watch on YouTube</span>
+                            </a>
+
+                            <!-- Gaming Video 2 -->
+                            <a href="https://youtu.be/VY-CY4huDFQ"
+                            target="_blank" rel="noopener noreferrer"
+                            class="video-preview">
+
+                                <img src="https://img.youtube.com/vi/VY-CY4huDFQ/hqdefault.jpg"
+                                    alt="MalBreadTV gaming video preview 2">
+
+                                <span class="video-preview-button">▶ Watch on YouTube</span>
+                            </a>
+
+                            <!-- Gaming Video 3 -->
+                            <a href="https://youtu.be/YxrCq2Wo-gM"
+                            target="_blank" rel="noopener noreferrer"
+                            class="video-preview">
+
+                                <img src="https://img.youtube.com/vi/YxrCq2Wo-gM/hqdefault.jpg"
+                                    alt="MalBreadTV gaming video preview 3">
+
+                                <span class="video-preview-button">▶ Watch on YouTube</span>
+                            </a>
+
+                        </div>
+
+                </details>
             </div>
 
 
-            <!-- other content and socials 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
-
-            <h3 class="platform-category">Other Content & Social Media</h3>
-
+            
+            <!-- Movie & Cinema Content 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <h3 class="platform-category">Movie & Cinema Content</h3>
             <div class="row g-4">
-
-                <!-- YouTube - MalBread -->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <a href="https://www.youtube.com/@MalBread"
-                    target="_blank" rel="noopener noreferrer"
-                    class="social-card">
-
-                        <img src="images/logos/youtube.png"
-                            alt=""
-                            aria-hidden="true"
-                            class="social-logo-bg">
-
-                        <div class="social-card-content">
-                            <h4>YouTube - MalBread</h4>
-                            <p>Discover movie reactions and other video content.</p>
-                            <span>Watch my reactions →</span>
-                        </div>
-
-                    </a>
-                </div>
-
-
-                <!-- Instagram -->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <a href="https://www.instagram.com/malbread/?hl=en"
-                    target="_blank" rel="noopener noreferrer"
-                    class="social-card">
-
-                        <img src="images/logos/instagram.png"
-                            alt=""
-                            aria-hidden="true"
-                            class="social-logo-bg">
-
-                        <div class="social-card-content">
-                            <h4>Instagram</h4>
-                            <p>Follow updates, announcements and behind-the-scenes moments.</p>
-                            <span>Follow me →</span>
-                        </div>
-
-                    </a>
-                </div>
-
-
-                <!-- X / Twitter -->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <a href="https://x.com/malbread_"
-                    target="_blank" rel="noopener noreferrer"
-                    class="social-card">
-
-                        <img src="images/logos/x.png"
-                            alt=""
-                            aria-hidden="true"
-                            class="social-logo-bg">
-
-                        <div class="social-card-content">
-                            <h4>X / Twitter</h4>
-                            <p>Keep up with my latest updates and announcements.</p>
-                            <span>Follow me →</span>
-                        </div>
-
-                    </a>
-                </div>
-
-
-                <!-- Threads -->
-                <div class="col-12 col-sm-6 col-lg-4">
-                    <a href="https://www.threads.com/@malbread"
-                    target="_blank" rel="noopener noreferrer"
-                    class="social-card">
-
-                        <img src="images/logos/threads.png"
-                            alt=""
-                            aria-hidden="true"
-                            class="social-logo-bg">
-
-                        <div class="social-card-content">
-                            <h4>Threads</h4>
-                            <p>Join casual conversations and everyday posts.</p>
-                            <span>Find me on Threads →</span>
-                        </div>
-
-                    </a>
-                </div>
-
 
                 <!-- Letterboxd -->
                 <div class="col-12 col-sm-6 col-lg-4">
@@ -531,19 +497,34 @@
                     class="social-card">
 
                         <img src="images/logos/letterboxd.png"
-                            alt=""
-                            aria-hidden="true"
+                            alt="" aria-hidden="true"
                             class="social-logo-bg">
 
                         <div class="social-card-content">
                             <h4>Letterboxd</h4>
-                            <p>Explore my movie reviews, ratings and reactions.</p>
-                            <span>See my movie diary →</span>
+                            <p>Explore my movie diary, ratings, reviews and everything cinema!</p>
+                            <span>Explore my movie diary →</span>
                         </div>
-
                     </a>
                 </div>
 
+                <!-- MalBread Reaction YouTube -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.youtube.com/@MalBread"
+                    target="_blank" rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/youtube.png"
+                            alt="" aria-hidden="true"
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>MalBread Reactions</h4>
+                            <p>Join me for movie and TV reactions, first impressions and entertainment adventures.</p>
+                            <span>Watch my reactions →</span>
+                        </div>
+                    </a>
+                </div>
 
                 <!-- Patreon -->
                 <div class="col-12 col-sm-6 col-lg-4">
@@ -552,18 +533,165 @@
                     class="social-card">
 
                         <img src="images/logos/patreon.png"
-                            alt=""
-                            aria-hidden="true"
+                            alt="" aria-hidden="true"
                             class="social-logo-bg">
 
                         <div class="social-card-content">
                             <h4>Patreon</h4>
-                            <p>Support my content and help the MalBread community grow.</p>
-                            <span>Support my work →</span>
+                            <p>Enjoy ad-free and unedited movie and TV reactions, plus extra content.</p>
+                            <span>Join my Patreon →</span>
                         </div>
-
                     </a>
                 </div>
+
+            </div>
+
+            
+            <!-- Reaction Videos Sneak Peek 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <details class="sneak-peek">
+
+                <summary>MalBread Reaction Sneak Peek!</summary>
+
+                <div class="sneak-peek-gallery">
+
+                    <!-- Reaction Video 1 -->
+                    <a href="https://youtu.be/0Y1lsCHgris"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="video-preview">
+
+                        <img src="https://img.youtube.com/vi/0Y1lsCHgris/hqdefault.jpg"
+                            alt="MalBread movie reaction video preview 1">
+
+                        <span class="video-preview-button">▶ Watch on YouTube</span>
+                    </a>
+
+                    <!-- Reaction Video 2 -->
+                    <a href="https://youtu.be/Lt-nkFJOo4I"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="video-preview">
+
+                        <img src="https://img.youtube.com/vi/Lt-nkFJOo4I/hqdefault.jpg"
+                            alt="MalBread movie reaction video preview 2">
+
+                        <span class="video-preview-button">▶ Watch on YouTube</span>
+                    </a>
+
+                    <!-- Reaction Video 3 -->
+                    <a href="https://youtu.be/PcsNpZVnkdA"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="video-preview">
+
+                        <img src="https://img.youtube.com/vi/PcsNpZVnkdA/hqdefault.jpg"
+                            alt="MalBread movie reaction video preview 3">
+
+                        <span class="video-preview-button">▶ Watch on YouTube</span>
+                    </a>
+
+                </div>
+
+            </details>
+
+
+            <!-- Social Media Accts🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <h3 class="platform-category">Social Media</h3>
+
+            <div class="row g-4">
+
+                <!-- Threads -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.threads.com/@malbread"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/threads.png"
+                            alt=""
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Threads</h4>
+                            <p>Join me for gaming updates, conversations, and community moments!</p>
+                            <span>Follow Me</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Instagram -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://www.instagram.com/malbread/?hl=en"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/instagram.png"
+                            alt=""
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>Instagram</h4>
+                            <p>Check out my latest posts, behind-the-scenes moments, and updates!</p>
+                            <span>Follow Me</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- X / Twitter -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <a href="https://x.com/malbread_"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                        <img src="images/logos/twitter.png"
+                            alt=""
+                            class="social-logo-bg">
+
+                        <div class="social-card-content">
+                            <h4>X / Twitter</h4>
+                            <p>Follow along for announcements, gaming discussions, and more!</p>
+                            <span>Follow Me</span>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+
+            
+
+            <!-- Instagram Post Sneak Peek 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 -->
+            <details class="sneak-peek">
+
+                <summary>Insta Sneak Peek!</summary>
+
+                <div class="instagram-preview-grid">
+
+                    <!-- Instagram Post 1 -->
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/p/DcgzB8eCQuv/"
+                        data-instgrm-version="14">
+                    </blockquote>
+
+                    <!-- Instagram Post 2 -->
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/p/DU1UuQkiYFA/"
+                        data-instgrm-version="14">
+                    </blockquote>
+
+                    <!-- Instagram Post 3 -->
+                    <blockquote class="instagram-media"
+                        data-instgrm-permalink="https://www.instagram.com/p/DQOFiNyDjs_/"
+                        data-instgrm-version="14">
+                    </blockquote>
+
+                </div>
+
+            </details>
+
+
+            </div>            
 
             </div>
 
@@ -596,7 +724,7 @@
 
                 <div class="col-12 col-sm-6 col-lg-4">
                     <div class="stat-card">
-                        <h3>4,037</h3>
+                        <h3>4,000+</h3>
                         <p>Total Followers</p>
                         <span>Reached 4K in November 2026</span>
                     </div>
@@ -842,6 +970,56 @@ END OF OLD GAME POSTER SECTION -->
         <div class="poster-window">
             <div class="row g-4 poster-grid">
 
+                
+                <!-- Action and Soulslike Games -->
+                 <div class="game-genre">
+                    <h5>Action & Soulslike Games</h5>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/elden-ring.png" alt="Cover artwork for Elden Ring" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Elden+Ring" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLUBvYpcthiST2tDdiRtMMCwUpXPrbdC96&si=D8gZ03qqAV2Af1Rr" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Elden Ring</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/clair-obscur-expedition-33.png" alt="Cover artwork for Clair Obscur: Expedition 33" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Clair+Obscur+Expedition+33" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://www.youtube.com/playlist?list=PLUBvYpcthiSS_h9oSKxm4Edx52l3tEAdD" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Clair Obscur: Expedition 33</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/beast-of-reincarnation.png" alt="Cover artwork for Beast of Reincarnation" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Beast+of+Reincarnation" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
+                            <a href="https://youtube.com/playlist?list=PLHHDtiaT1O5s&si=HMy45-HNwEHlOfEl" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Beast of Reincarnation</h4>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <div class="game-card">
+                        <img src="images/games/bloodborne.png" alt="Cover artwork for Bloodborne" class="game-poster">
+                        <div class="game-overlay">
+                            <a href="https://store.steampowered.com/search/?term=Bloodborne" target="_blank" rel="noopener noreferrer" class="game-link">Game Information</a>
+                            <a href="https://www.youtube.com/playlist?list=PLW0HdWex_928" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
+                        </div>
+                        <h4>Bloodborne</h4>
+                    </div>
+                </div>
+                
+                
                 <!-- Indie Games -->
                 <div class="game-genre">
                     <h5>Indie Games</h5>
@@ -984,55 +1162,7 @@ END OF OLD GAME POSTER SECTION -->
                         </div>
                         <h4>The Quarry</h4>
                     </div>
-                </div>
-
-                <!-- Action and Soulslike Games -->
-                 <div class="game-genre">
-                    <h5>Action & Soulslike Games</h5>
-                </div>
-                <div class="col-6 col-lg-3">
-                    <div class="game-card">
-                        <img src="images/games/elden-ring.png" alt="Cover artwork for Elden Ring" class="game-poster">
-                        <div class="game-overlay">
-                            <a href="https://store.steampowered.com/search/?term=Elden+Ring" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
-                            <a href="https://youtube.com/playlist?list=PLUBvYpcthiST2tDdiRtMMCwUpXPrbdC96&si=D8gZ03qqAV2Af1Rr" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
-                        </div>
-                        <h4>Elden Ring</h4>
-                    </div>
-                </div>
-
-                <div class="col-6 col-lg-3">
-                    <div class="game-card">
-                        <img src="images/games/clair-obscur-expedition-33.png" alt="Cover artwork for Clair Obscur: Expedition 33" class="game-poster">
-                        <div class="game-overlay">
-                            <a href="https://store.steampowered.com/search/?term=Clair+Obscur+Expedition+33" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
-                            <a href="https://www.youtube.com/playlist?list=PLUBvYpcthiSS_h9oSKxm4Edx52l3tEAdD" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
-                        </div>
-                        <h>Clair Obscur: Expedition 33</h4>
-                    </div>
-                </div>
-
-                <div class="col-6 col-lg-3">
-                    <div class="game-card">
-                        <img src="images/games/beast-of-reincarnation.png" alt="Cover artwork for Beast of Reincarnation" class="game-poster">
-                        <div class="game-overlay">
-                            <a href="https://store.steampowered.com/search/?term=Beast+of+Reincarnation" target="_blank" rel="noopener noreferrer" class="game-link">Steam Game Page</a>
-                            <a href="https://youtube.com/playlist?list=PLHHDtiaT1O5s&si=HMy45-HNwEHlOfEl" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
-                        </div>
-                        <h4>Beast of Reincarnation</h4>
-                    </div>
-                </div>
-
-                <div class="col-6 col-lg-3">
-                    <div class="game-card">
-                        <img src="images/games/bloodborne.png" alt="Cover artwork for Bloodborne" class="game-poster">
-                        <div class="game-overlay">
-                            <a href="https://store.steampowered.com/search/?term=Bloodborne" target="_blank" rel="noopener noreferrer" class="game-link">Game Information</a>
-                            <a href="https://www.youtube.com/playlist?list=PLW0HdWex_928" target="_blank" rel="noopener noreferrer" class="game-link">Watch My First Playthrough</a>
-                        </div>
-                        <h4>Bloodborne</h4>
-                    </div>
-                </div>
+                </div>                
 
             </div>
         </div>
@@ -1172,6 +1302,7 @@ END OF OLD GAME POSTER SECTION -->
 
         </div>
 
+        
     </section>
 
 
@@ -1974,5 +2105,9 @@ END OF OLD GAME POSTER SECTION -->
 
 <!-- Bootstrap JavaScript Bundle -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Instagram Embed Script -->
+<script async src="https://www.instagram.com/embed.js"></script>
+
 </body>
 </html>

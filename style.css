@@ -1,5 +1,15 @@
 /* MalBread Creator Portfolio */
 
+/* Design Choice:
+   I created a consistent colour palette inspired by my MalBread
+   bakery theme. Pink and cream create a warm, welcoming atmosphere,
+   while dark brown provides contrast and improves readability.
+   I also use different fonts to distinguish headings, decorative
+   phrases, and regular body text.
+*/
+
+
+
 /* Website Font Settings */
 :root {
     --font-heading: "Cooper Black", Georgia, serif;
@@ -649,6 +659,237 @@ header {
     position: relative;
     z-index: 1;
 }
+
+
+
+/* Social Media Sneak Peek Galleries 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.sneak-peek {
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Sneak Peek Button */
+.sneak-peek summary {
+    display: inline-block;
+    background-color: #F8D7AF;
+    color: #CD3161;
+    border: 2px solid #D86489;
+    border-radius: 25px;
+    padding: 9px 16px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    transition: all 0.3s ease;
+}
+
+.sneak-peek summary::-webkit-details-marker {
+    display: none;
+}
+
+.sneak-peek summary::after {
+    content: " +";
+}
+
+.sneak-peek[open] summary::after {
+    content: " −";
+}
+
+.sneak-peek summary:hover {
+    background-color: #CD3161;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+}
+
+.sneak-peek summary:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Sneak Peek Slide Animation */
+.sneak-peek-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin: 0 auto;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-20px);
+    transition: max-height 0.6s ease,
+                opacity 0.5s ease,
+                transform 0.6s ease,
+                margin 0.6s ease;
+}
+
+.sneak-peek[open] .sneak-peek-gallery {
+    max-height: 500px;
+    opacity: 1;
+    transform: translateY(0);
+    margin: 25px auto 40px;
+}
+
+/* Smooth Sneak Peek Closing Animation 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.sneak-peek.closing .sneak-peek-gallery {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-20px);
+    margin: 0 auto;
+}
+
+
+/* Video Thumbnails */
+.sneak-peek-gallery a {
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.sneak-peek-gallery img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.sneak-peek-gallery a:hover img {
+    transform: scale(1.05);
+}
+
+.sneak-peek-gallery a:focus-visible {
+    outline: 3px solid #CD3161;
+    outline-offset: 3px;
+}
+
+
+/* Instagram Sneak Peek Animation 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.instagram-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transform: translateY(-20px);
+    margin: 0 auto;
+    transition: max-height 0.6s ease,
+                opacity 0.5s ease,
+                transform 0.6s ease,
+                margin 0.6s ease;
+}
+
+.sneak-peek[open] .instagram-preview-grid {
+    max-height: 2000px;
+    opacity: 1;
+    transform: translateY(0);
+    margin: 25px auto 40px;
+}
+
+.instagram-preview-grid .instagram-media {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+}
+
+@media (max-width: 900px) {
+    .instagram-preview-grid {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+    }
+}
+
+
+/* Gaming Video Hover Effects 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.video-preview {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+    text-decoration: none;
+}
+
+.video-preview img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* YouTube Button */
+.video-preview-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -40%);
+    background-color: #CD3161;
+    color: #FFFFFF;
+    padding: 12px 18px;
+    border-radius: 25px;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Thumbnail Hover Effect */
+.video-preview:hover img {
+    opacity: 0.55;
+    transform: scale(1.03);
+}
+
+/* Reveal YouTube Button */
+.video-preview:hover .video-preview-button,
+.video-preview:focus-visible .video-preview-button {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%);
+}
+
+/* Keyboard Accessibility */
+.video-preview:focus-visible {
+    outline: 3px solid #35242C;
+    outline-offset: 4px;
+}
+
+/* Keep Button Visible on Touchscreens */
+@media (hover: none) {
+    .video-preview-button {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, -50%);
+    }
+
+    .video-preview img {
+        opacity: 0.75;
+    }
+}
+
+/* Mobile Layout */
+@media (max-width: 576px) {
+    .sneak-peek-gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .sneak-peek[open] .sneak-peek-gallery {
+        max-height: 1200px;
+    }
+}
+
+
 
 
 /* Twitch stats section 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 --> */
@@ -1908,4 +2149,32 @@ header {
     font-size: 14px;
     font-weight: 600;
     margin-top: 5px;
+}
+
+
+
+/* Instagram Post Previews 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+
+.instagram-preview-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 35px auto 40px;
+    align-items: start;
+}
+
+/* Keep Instagram embeds within their columns */
+.instagram-preview-grid .instagram-media {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    margin: 0 auto !important;
+}
+
+@media (max-width: 900px) {
+    .instagram-preview-grid {
+        grid-template-columns: 1fr;
+        max-width: 540px;
+    }
 }

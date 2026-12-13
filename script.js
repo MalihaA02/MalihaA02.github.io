@@ -79,6 +79,15 @@ document.addEventListener("DOMContentLoaded", function () {
             }
         }
 
+
+        // Design Choice:
+        // I created an expandable poster collection to showcase more games
+        // without displaying the entire collection at once. This keeps the
+        // page organized and prevents the section from becoming too long.
+        // Visitors can choose to expand or collapse the collection depending
+        // on how much they want to explore.
+
+
         // Show more or show less when the button is clicked.
         toggleButton.addEventListener("click", function () {
 
@@ -123,6 +132,13 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
+// Design Choice:
+// I added an interactive baguette illustration to make the About Me
+// section more playful and connected to my bakery branding. Visitors
+// can click the illustration to reveal the text. I also included
+// keyboard accessibility and ARIA attributes so the interaction
+// communicates its state to assistive technologies.
+
 
 /* Interactive About Me Baguette 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
 
@@ -150,7 +166,12 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 
 
-
+// Design Choice:
+// I added an interactive 3D globe to visually introduce my location
+// instead of simply displaying it as plain text. The globe highlights
+// Montréal with a pink marker to match my website's colour palette.
+// I also included a resize function so the globe adjusts to the
+// available space when the browser window changes size.
 
 // Montréal Interactive Globe 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞
 document.addEventListener("DOMContentLoaded", function () {
@@ -204,3 +225,37 @@ document.addEventListener("DOMContentLoaded", function () {
     window.addEventListener("resize", resizeGlobe);
 
 });
+
+
+
+// Sneak Peek Gallery Animation 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞
+
+document.querySelectorAll(".sneak-peek").forEach(function (gallery) {
+
+    const button = gallery.querySelector("summary");
+
+    button.addEventListener("click", function (event) {
+
+        event.preventDefault();
+
+        // Close the gallery with a smooth animation
+        if (gallery.open) {
+
+            gallery.classList.add("closing");
+
+            setTimeout(function () {
+                gallery.open = false;
+                gallery.classList.remove("closing");
+            }, 600);
+
+        } 
+        
+        // Open the gallery
+        else {
+            gallery.open = true;
+        }
+
+    });
+
+});
+
