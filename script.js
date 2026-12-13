@@ -148,3 +148,59 @@ document.addEventListener("DOMContentLoaded", function () {
     }
 
 });
+
+
+
+
+// Montréal Interactive Globe 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞
+document.addEventListener("DOMContentLoaded", function () {
+
+    const globeContainer = document.getElementById("montreal-globe");
+
+    // Check that the globe container and library exist
+    if (!globeContainer || typeof Globe === "undefined") {
+        return;
+    }
+
+    // Create the globe
+    const globe = new Globe(globeContainer)
+
+        // Simple Earth texture
+        .globeImageUrl("https://cdn.jsdelivr.net/npm/three-globe/example/img/earth-blue-marble.jpg")
+
+        // Remove unnecessary background effects
+        .backgroundColor("rgba(0, 0, 0, 0)")
+        .showAtmosphere(false)
+
+        // Add Montréal marker
+        .pointsData([
+            {
+                lat: 45.5019,
+                lng: -73.5674,
+                name: "Montréal, Canada"
+            }
+        ])
+
+        .pointColor(() => "#CD3161")
+        .pointRadius(0.6)
+        .pointAltitude(0.02)
+        .pointLabel("name")
+
+        // Focus the globe on Montréal
+        .pointOfView({
+            lat: 45.5019,
+            lng: -73.5674,
+            altitude: 2.2
+        });
+
+    // Keep the globe correctly sized
+    function resizeGlobe() {
+        globe
+            .width(globeContainer.clientWidth)
+            .height(globeContainer.clientHeight);
+    }
+
+    resizeGlobe();
+    window.addEventListener("resize", resizeGlobe);
+
+});

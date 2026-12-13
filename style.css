@@ -1224,55 +1224,94 @@ header {
 
 /* Collaboration Opportunities 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
 
-.collaboration-container {
-    margin-bottom: 85px;
+
+/* Let's Collaborate Grid 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.collaboration-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 950px;
+    margin: 50px auto;
+    align-items: stretch;
 }
 
-.collaboration-container h3 {
-    color: #35242C;
-    font-size: 29px;
-    margin-bottom: 15px;
-}
-
-.collaboration-container > p {
-    max-width: 700px;
-    margin: 0 auto 40px;
-    font-size: 16px;
-    line-height: 1.8;
-}
-
+/* Collaboration White Cards */
 .collaboration-card {
+    aspect-ratio: 1 / 1;
     background-color: #FFFFFF;
-    border-radius: 15px;
-    padding: 30px 22px;
-    height: 100%;
-    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.07);
-    transition: all 0.3s ease;
+    border: 2px solid #D86489;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(53, 36, 44, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .collaboration-card:hover {
-    background-color: #F8D7AF;
-    transform: translateY(-6px);
-    box-shadow: 0 9px 20px rgba(53, 36, 44, 0.12);
-}
-
-.collaboration-icon {
-    font-size: 38px;
-    margin-bottom: 15px;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(53, 36, 44, 0.15);
 }
 
 .collaboration-card h4 {
     color: #CD3161;
-    font-size: 20px;
+    font-size: 19px;
     margin-bottom: 15px;
 }
 
 .collaboration-card p {
     color: #35242C;
     font-size: 14px;
-    line-height: 1.8;
+    line-height: 1.7;
     margin: 0;
 }
+
+/* Bakery Illustrations */
+.collaboration-image {
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.collaboration-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+/* Mobile Single Column */
+@media (max-width: 576px) {
+    .collaboration-grid {
+        grid-template-columns: 1fr;
+        max-width: 320px;
+        gap: 15px;
+    }
+
+    .collaboration-card,
+    .collaboration-image {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+    }
+
+    .collaboration-card {
+        padding: 25px;
+    }
+
+    .collaboration-card h4 {
+        font-size: 18px;
+    }
+
+    .collaboration-card p {
+        font-size: 14px;
+    }
+}
+
 
 /* Partnership Contact Call to Action 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
 
@@ -1814,4 +1853,59 @@ header {
     color: #FFFFFF;
     outline: 3px solid #35242C;
     outline-offset: 4px;
+}
+
+
+
+/* Home Introduction and Globe 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.hero-location-container {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+    gap: 35px;
+    max-width: 950px;
+    margin: 0 auto 35px;
+    text-align: left;
+}
+
+.hero-description {
+    font-size: 17px;
+    line-height: 1.9;
+}
+
+.hero-description p {
+    margin: 0;
+}
+
+.hero-description strong {
+    color: #CD3161;
+}
+
+.hero-globe {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+/* Simple Montréal Globe 🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞🍞 */
+.hero-globe {
+    width: 100%;
+    max-width: 330px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#montreal-globe {
+    width: 100%;
+    height: 330px;
+}
+
+.globe-location {
+    color: #CD3161;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 5px;
 }
